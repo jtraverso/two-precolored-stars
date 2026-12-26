@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and specify the version used."
+type: software
+title: "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs"
+version: "1.0"
+authors:
+  - family-names: "Traverso Gianini"
+    given-names: "Juan Pablo"
+    orcid: "https://orcid.org/0009-0003-6068-4096"
+url: "https://github.com/jtraverso/two-precolored-stars"
+license: Apache-2.0
+keywords:
+  - edge precoloring extension
+  - bipartite multigraphs
+  - perfect matchings
+  - alternating paths
+  - palettes
+
+preferred-citation:
+  type: article
+  title: "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs"
+  authors:
+    - family-names: "Traverso Gianini"
+      given-names: "Juan Pablo"
+      orcid: "https://orcid.org/0009-0003-6068-4096"
+  doi: "10.5281/zenodo.25645081"
+  year: 2026
+  version: "1.0"

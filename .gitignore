@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.aux
+*.xdv
+05_formalization/lean/.build/
+05_formalization/lean/vendor/

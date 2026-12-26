@@ -1,0 +1,28 @@
+{
+  "title": "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0",
+  "creators": [
+    {
+      "name": "Traverso Gianini, Juan Pablo",
+      "affiliation": "Independent researcher, Santiago, Chile",
+      "orcid": "0009-0003-6068-4096"
+    }
+  ],
+  "description": "A proper four-edge coloring of a 4-regular bipartite multigraph can realize any assignment of four distinct colors at one vertex. At a neighbor joined to it by a single edge, in which of the six orders can the remaining three colors appear? Testing each prescribed pair of edges separately can miss an obstruction to realizing all three pairs together. We prove that if deleting the two vertices leaves a connected graph, at least two even and two odd orders extend. Exactly four extend if and only if a bridge of the remaining graph separates the six exposed ends into two triples, each meeting both sides of the bipartition. Otherwise at least five extend. Both bounds are sharp for arbitrarily large simple graphs. The last step of the proof reduces to twelve boundary positions. Starting from a target coloring there, at most five switches along alternating paths suffice to restore the two deleted interior vertices. We also show that in a connected bipartite multigraph with six vertices of degree two and all others of degree four, the six vertices can receive distinct pairs of colors in a proper four-edge coloring exactly when the order is odd.",
+  "keywords": [
+    "edge precoloring extension",
+    "bipartite multigraphs",
+    "alternating paths",
+    "palettes"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jtraverso/two-precolored-stars",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

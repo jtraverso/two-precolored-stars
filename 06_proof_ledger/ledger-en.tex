@@ -1,0 +1,61 @@
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{float}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{4\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx,tikz}
+\providecommand{\pandocbounded}[1]{#1}
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\hypersetup{pdftitle={Two Precolored Stars — Proof Ledger},pdfauthor={Juan Pablo Traverso Gianini},pdflang={en-US},colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\title{Two Precolored Stars — Proof Ledger}
+\author{Juan Pablo Traverso Gianini\\\small Independent researcher, Santiago, Chile\\\small \href{mailto:jtraverso@gmail.com}{jtraverso@gmail.com}\\\small \href{https://orcid.org/0009-0003-6068-4096}{ORCID 0009-0003-6068-4096}}
+\date{\small Preprint 1.0 \enspace$\cdot$\enspace December 26, 2026\\
+\href{https://doi.org/10.5281/zenodo.25645081}{DOI 10.5281/zenodo.25645081}\enspace$\cdot$\enspace\href{https://github.com/jtraverso/two-precolored-stars}{Project repository}}
+\begin{document}
+\raggedbottom\maketitle\small\setlength{\parskip}{2pt}
+
+\subsection{How to follow the proof}\label{how-to-follow-the-proof}
+
+All eight statements appear in \texttt{Paper.lean} under \texttt{TwoStars.Paper}. Paths below start in \path{05_formalization/lean}. The paper uses each permutation once, even when it has several coloring witnesses.
+
+\textbf{Theorem 1.1} (\texttt{theorem\_1\_1}). Apply Lemma 1.2 to the missing orders of a given parity. Two missing orders of opposite parity agree in one entry. Lemma 2.2 turns that obstruction into a mixed bridge. The examples and the replacement of each edge by a two-port piece prove sharpness for arbitrarily large simple graphs.
+
+\textbf{Lemma 1.2} (\texttt{lemma\_1\_2}). Sections 4--6. Reduce small cuts first, then delete two neighboring vertices. The six-vertex base is the complete bipartite graph on two triples. In the last step a target with distinct left cut colors lets us restore both vertices. The written table uses one path at a time after enlargement. Lean checks all four original profiles by exclusion.
+
+\textbf{Lemma 2.1} (\texttt{lemma\_2\_1}). Delete the two port endpoints. The prescribed color restricts to a perfect matching. Conversely, close the four remaining ends with two new vertices and factor the cubic remainder. Connectivity is unnecessary here.
+
+\textbf{Lemma 2.2} (\texttt{lemma\_2\_2}). A minimal Hall obstruction yields a balanced set with just one crossing edge. Connectivity rules out zero crossings. For the reverse implication use the incidence identity (1) on the specified side of the bridge.
+
+\textbf{Corollary 3.1} (\texttt{corollary\_3\_1}). Relabel the examples in Table 1 independently on each side. There are nine ways to forbid an entry, six ways to omit one permutation, and one full family. The arbitrary-size assertion concerns each labeled family.
+
+\textbf{Corollary 3.2} (\texttt{corollary\_3\_2}). A required outer order determines the second order from the first by a bijection. The intersection bound counts distinct intermediate orders. The example attaining two is checked separately in \path{supplement/Checks.lean} under \texttt{05\_formalization}.
+
+\textbf{Lemma 4.1} (\texttt{lemma\_4\_1}). In \texttt{FiveOne.lean}, the two slots select one label from each part. The discarded label stays in the graph. At zero available slots, equality in the degree bound would disconnect the piece. The formal induction can also use the exchange of Section 4.5.
+
+\textbf{Theorem 7.1} (\texttt{theorem\_7\_1}). Each color must meet an even number of vertices. Conversely the Hall construction of Section 7.1 allocates incidences before two successive two-colorings separate the palettes. The Euler tour in Section 7 is an alternative written proof.
+
+\subsection{Evidence}\label{evidence}
+
+The four traces and their replay are in \path{05_formalization/audit}. The clean project build and axiom output are recorded in \texttt{freeze.json} and \texttt{lean.log} there. Five supplementary checks cover the sharp joining example, cancellation and the short table. The companion explains the scope of each check.
+
+\end{document}

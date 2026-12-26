@@ -1,0 +1,61 @@
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{float}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{4\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx,tikz}
+\providecommand{\pandocbounded}[1]{#1}
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\hypersetup{pdftitle={Dos estrellas precoloreadas — Guía de las pruebas},pdfauthor={Juan Pablo Traverso Gianini},pdflang={es-CL},colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\title{Dos estrellas precoloreadas — Guía de las pruebas}
+\author{Juan Pablo Traverso Gianini\\\small Investigador independiente, Santiago, Chile\\\small \href{mailto:jtraverso@gmail.com}{jtraverso@gmail.com}\\\small \href{https://orcid.org/0009-0003-6068-4096}{ORCID 0009-0003-6068-4096}}
+\date{\small Preprint 1.0 \enspace$\cdot$\enspace 26 de diciembre de 2026\\
+\href{https://doi.org/10.5281/zenodo.25645081}{DOI 10.5281/zenodo.25645081}\enspace$\cdot$\enspace\href{https://github.com/jtraverso/two-precolored-stars}{Repositorio del proyecto}}
+\begin{document}
+\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabla}\raggedbottom\maketitle\small\setlength{\parskip}{2pt}
+
+\subsection{Cómo seguir la demostración}\label{cuxf3mo-seguir-la-demostraciuxf3n}
+
+Los ocho enunciados aparecen en \texttt{Paper.lean} bajo \texttt{TwoStars.Paper}. Las rutas siguientes parten de \path{05_formalization/lean}. El paper cuenta una sola vez cada permutación, aunque varias coloraciones la realicen.
+
+\textbf{Teorema 1.1} (\texttt{theorem\_1\_1}). Apliquemos el Lema 1.2 a los órdenes ausentes de una paridad dada. Dos órdenes ausentes de paridad opuesta coinciden en una correspondencia. El Lema 2.2 convierte esa obstrucción en un puente mixto. Los ejemplos y la sustitución de cada arista por una pieza de dos puertos prueban que las cotas se alcanzan en grafos simples arbitrariamente grandes.
+
+\textbf{Lema 1.2} (\texttt{lemma\_1\_2}). Secciones 4--6. Primero reducimos los cortes pequeños y luego suprimimos dos vértices vecinos. El caso base de seis vértices es el grafo bipartito completo entre dos ternas. En el último paso, un objetivo con colores distintos en el corte izquierdo permite reponer ambos vértices. La tabla escrita usa un camino a la vez tras la ampliación. Lean verifica por exclusión los cuatro perfiles originales.
+
+\textbf{Lema 2.1} (\texttt{lemma\_2\_1}). Suprimamos los dos extremos de los puertos. El color prescrito se restringe a un emparejamiento perfecto. Recíprocamente, cerramos los cuatro extremos restantes con dos vértices nuevos y factorizamos el resto cúbico. Aquí podemos prescindir de la conexidad.
+
+\textbf{Lema 2.2} (\texttt{lemma\_2\_2}). Una obstrucción minimal de Hall da un conjunto equilibrado con una única arista que cruza el corte. La conexidad descarta que no haya cruces. Para la implicación inversa aplicamos la identidad de incidencias (1) en el lado indicado del puente.
+
+\textbf{Corolario 3.1} (\texttt{corollary\_3\_1}). Reetiquetemos los ejemplos de la Tabla 1 por separado a cada lado. Hay nueve maneras de prohibir una correspondencia, seis de omitir una permutación y una familia completa. Cada familia etiquetada se puede realizar en tamaños arbitrariamente grandes.
+
+\textbf{Corolario 3.2} (\texttt{corollary\_3\_2}). Un orden exterior prescrito determina el segundo orden a partir del primero mediante una biyección. La cota de la intersección cuenta órdenes intermedios distintos. El ejemplo que alcanza dos se verifica por separado en \path{supplement/Checks.lean} dentro de \texttt{05\_formalization}.
+
+\textbf{Lema 4.1} (\texttt{lemma\_4\_1}). En \texttt{FiveOne.lean} las dos plazas seleccionan una etiqueta de cada parte. La etiqueta descartada sigue en el grafo. Sin plazas disponibles, la igualdad en la cota de grados desconectaría la pieza. La inducción formal también puede usar el intercambio de la Sección 4.5.
+
+\textbf{Teorema 7.1} (\texttt{theorem\_7\_1}). Cada color debe incidir en un número par de vértices. Recíprocamente, la construcción de Hall de la Sección 7.1 asigna las incidencias antes de que dos coloraciones sucesivas con dos colores separen las paletas. El recorrido euleriano de la Sección 7 es una demostración escrita alternativa.
+
+\subsection{Evidencia}\label{evidencia}
+
+Las cuatro trazas y su verificación están en \path{05_formalization/audit}. Allí se registran la compilación limpia del proyecto y la salida de axiomas en \texttt{freeze.json} y \texttt{lean.log}. Cinco comprobaciones suplementarias cubren el ejemplo óptimo de unión, la cancelación y la tabla breve. El companion explica el alcance de cada comprobación.
+
+\end{document}

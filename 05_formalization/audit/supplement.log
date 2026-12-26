@@ -1,0 +1,3 @@
+'TwoStars.Supplement.sharp_join' depends on axioms: [propext, Quot.sound]
+'TwoStars.Supplement.pad_iff' depends on axioms: [propext, Quot.sound]
+'TwoStars.Supplement.restrict_lift' depends on axioms: [propext, Quot.sound]

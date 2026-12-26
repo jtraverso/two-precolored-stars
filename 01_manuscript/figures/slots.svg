@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="248" viewBox="0 0 360 124">
+<text x="80" y="11.3" text-anchor="middle" font-family="serif" font-size="10">Two slots</text>
+<path d="M27 27 Q79.5 32.0 132 37" fill="none" stroke="#a0371b" stroke-width="1.1" stroke-dasharray="4 2"/>
+<path d="M27 47 Q79.5 42.0 132 37" fill="none" stroke="#1a3348" stroke-width="1.1" />
+<path d="M27 67 Q79.5 72.0 132 77" fill="none" stroke="#a0371b" stroke-width="1.1" stroke-dasharray="4 2"/>
+<path d="M27 87 Q79.5 82.0 132 77" fill="none" stroke="#1a3348" stroke-width="1.1" />
+<circle cx="27" cy="27" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="15" y="30.3" text-anchor="middle" font-family="serif" font-size="10">1</text>
+<circle cx="27" cy="47" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="15" y="50.3" text-anchor="middle" font-family="serif" font-size="10">2</text>
+<circle cx="27" cy="67" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="15" y="70.3" text-anchor="middle" font-family="serif" font-size="10">3</text>
+<circle cx="27" cy="87" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="15" y="90.3" text-anchor="middle" font-family="serif" font-size="10">4</text>
+<circle cx="27" cy="107" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="15" y="110.3" text-anchor="middle" font-family="serif" font-size="10">d</text>
+<circle cx="132" cy="37" r="3.2" fill="#ffffff" stroke="#172f44"/>
+<text x="145" y="40.3" text-anchor="middle" font-family="serif" font-size="10">P</text>
+<circle cx="132" cy="77" r="3.2" fill="#ffffff" stroke="#172f44"/>
+<text x="145" y="80.3" text-anchor="middle" font-family="serif" font-size="10">Q</text>
+<text x="263" y="11.3" text-anchor="middle" font-family="serif" font-size="10">Closure</text>
+<path d="M210 27 Q262.5 27.0 315 27" fill="none" stroke="#a0371b" stroke-width="1.1" stroke-dasharray="4 2"/>
+<path d="M210 47 Q262.5 62.5 315 78" fill="none" stroke="#1a3348" stroke-width="1.1" />
+<path d="M210 67 Q262.5 72.5 315 78" fill="none" stroke="#a0371b" stroke-width="1.1" stroke-dasharray="4 2"/>
+<path d="M210 87 Q262.5 82.5 315 78" fill="none" stroke="#1a3348" stroke-width="1.1" />
+<path d="M210 107 Q262.5 92.5 315 78" fill="none" stroke="#1a3348" stroke-width="1.1" />
+<circle cx="210" cy="27" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="198" y="30.3" text-anchor="middle" font-family="serif" font-size="10">1</text>
+<circle cx="210" cy="47" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="198" y="50.3" text-anchor="middle" font-family="serif" font-size="10">2</text>
+<circle cx="210" cy="67" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="198" y="70.3" text-anchor="middle" font-family="serif" font-size="10">3</text>
+<circle cx="210" cy="87" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="198" y="90.3" text-anchor="middle" font-family="serif" font-size="10">4</text>
+<circle cx="210" cy="107" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<text x="198" y="110.3" text-anchor="middle" font-family="serif" font-size="10">d</text>
+<circle cx="315" cy="27" r="3.2" fill="#ffffff" stroke="#172f44"/>
+<text x="328" y="30.3" text-anchor="middle" font-family="serif" font-size="10">b</text>
+<circle cx="315" cy="78" r="3.2" fill="#ffffff" stroke="#172f44"/>
+<text x="328" y="81.3" text-anchor="middle" font-family="serif" font-size="10">z</text>
+</svg>

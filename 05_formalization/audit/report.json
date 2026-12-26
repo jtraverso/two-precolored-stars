@@ -1,0 +1,485 @@
+{
+  "status": "PASS",
+  "scope": "Independent replay of R22 finite exclusions plus exhaustive exact validation of three explicit extremal examples; graph proofs and Lean separate",
+  "s6": [
+    {
+      "t": 3,
+      "p": 0,
+      "targets": 40,
+      "initial": 8,
+      "deletions": 63,
+      "pairings": 1174,
+      "switchAttempts": 7594,
+      "remaining": 0
+    },
+    {
+      "t": 2,
+      "p": 0,
+      "targets": 20,
+      "initial": 12,
+      "deletions": 8,
+      "pairings": 48,
+      "switchAttempts": 128,
+      "remaining": 0
+    },
+    {
+      "t": 3,
+      "p": 1,
+      "targets": 20,
+      "initial": 6,
+      "deletions": 20,
+      "pairings": 116,
+      "switchAttempts": 376,
+      "remaining": 0
+    },
+    {
+      "t": 2,
+      "p": 1,
+      "targets": 8,
+      "initial": 6,
+      "deletions": 2,
+      "pairings": 4,
+      "switchAttempts": 4,
+      "remaining": 0
+    }
+  ],
+  "examples": [
+    {
+      "name": "four signatures, mixed 3+3 bridge",
+      "multiplicityMatrix": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "leftPorts": [
+        0,
+        0,
+        1
+      ],
+      "rightPorts": [
+        0,
+        1,
+        1
+      ],
+      "ordinaryEdges": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bridgeIndices": [
+        2
+      ],
+      "signatureCount": 4,
+      "results": [
+        {
+          "permutation": [
+            0,
+            1,
+            2
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 4,
+          "witness": [
+            2,
+            3,
+            1,
+            0,
+            3
+          ],
+          "nodes": 15
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 4,
+          "witness": [
+            2,
+            3,
+            1,
+            0,
+            3
+          ],
+          "nodes": 15
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 4,
+          "witness": [
+            2,
+            3,
+            0,
+            1,
+            3
+          ],
+          "nodes": 15
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "realizable": false,
+          "numberOfLabelledColourings": 0,
+          "witness": null,
+          "nodes": 2
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 4,
+          "witness": [
+            2,
+            3,
+            0,
+            1,
+            3
+          ],
+          "nodes": 15
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "realizable": false,
+          "numberOfLabelledColourings": 0,
+          "witness": null,
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "name": "five signatures, alternating single-double hexagon",
+      "multiplicityMatrix": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "leftPorts": [
+        0,
+        1,
+        2
+      ],
+      "rightPorts": [
+        0,
+        1,
+        2
+      ],
+      "ordinaryEdges": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "bridgeIndices": [],
+      "signatureCount": 5,
+      "results": [
+        {
+          "permutation": [
+            0,
+            1,
+            2
+          ],
+          "realizable": false,
+          "numberOfLabelledColourings": 0,
+          "witness": null,
+          "nodes": 14
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 8,
+          "witness": [
+            2,
+            1,
+            3,
+            0,
+            2,
+            3,
+            1,
+            3,
+            0
+          ],
+          "nodes": 44
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 8,
+          "witness": [
+            2,
+            1,
+            3,
+            2,
+            0,
+            3,
+            0,
+            3,
+            1
+          ],
+          "nodes": 49
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 8,
+          "witness": [
+            3,
+            1,
+            2,
+            3,
+            0,
+            2,
+            0,
+            1,
+            3
+          ],
+          "nodes": 45
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 8,
+          "witness": [
+            2,
+            1,
+            3,
+            0,
+            2,
+            3,
+            0,
+            3,
+            1
+          ],
+          "nodes": 42
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 8,
+          "witness": [
+            1,
+            2,
+            3,
+            0,
+            2,
+            3,
+            0,
+            3,
+            1
+          ],
+          "nodes": 42
+        }
+      ]
+    },
+    {
+      "name": "six signatures, single ordinary edge",
+      "multiplicityMatrix": [
+        [
+          1
+        ]
+      ],
+      "leftPorts": [
+        0,
+        0,
+        0
+      ],
+      "rightPorts": [
+        0,
+        0,
+        0
+      ],
+      "ordinaryEdges": [
+        [
+          0,
+          0
+        ]
+      ],
+      "bridgeIndices": [
+        0
+      ],
+      "signatureCount": 6,
+      "results": [
+        {
+          "permutation": [
+            0,
+            1,
+            2
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 1,
+          "witness": [
+            3
+          ],
+          "nodes": 2
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 1,
+          "witness": [
+            3
+          ],
+          "nodes": 2
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 1,
+          "witness": [
+            3
+          ],
+          "nodes": 2
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 1,
+          "witness": [
+            3
+          ],
+          "nodes": 2
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 1,
+          "witness": [
+            3
+          ],
+          "nodes": 2
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "realizable": true,
+          "numberOfLabelledColourings": 1,
+          "witness": [
+            3
+          ],
+          "nodes": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "revision": "2058df1f297c096ec71d5564b6ec57f914b9db31",
+  "command": "python -B certo/check_short.py",
+  "comparison": "Exact JSON equality with audit/negative.json",
+  "results": [
+    {
+      "t": 3,
+      "p": 0,
+      "required": 63,
+      "optional": 0,
+      "target_omissions_rejected": 32,
+      "mergers": 6,
+      "mergers_rejected": 5,
+      "sha256": "e0a38a0894e3f6303a858f1e6b6429dda7a9d723eb7d47fcface0c7466b493f2"
+    },
+    {
+      "t": 2,
+      "p": 0,
+      "required": 8,
+      "optional": 0,
+      "target_omissions_rejected": 8,
+      "mergers": 0,
+      "mergers_rejected": 0,
+      "sha256": "da9f92a530f6bf7cdb4d82b05916b5a721ce673ac2fd52f4a2d680e628866937"
+    },
+    {
+      "t": 3,
+      "p": 1,
+      "required": 20,
+      "optional": 0,
+      "target_omissions_rejected": 14,
+      "mergers": 4,
+      "mergers_rejected": 3,
+      "sha256": "9c7c8327b7e3ce621ada005dce7ced0c9e8a1fe87ea706f709512868eb2a32bb"
+    },
+    {
+      "t": 2,
+      "p": 1,
+      "required": 2,
+      "optional": 0,
+      "target_omissions_rejected": 2,
+      "mergers": 0,
+      "mergers_rejected": 0,
+      "sha256": "4a6f20efe2b444518e067d6ed5fa14cd64ac9c0e96de1981e68b1e227e9f076c"
+    }
+  ]
+}

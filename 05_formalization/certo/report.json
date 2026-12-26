@@ -1,0 +1,262 @@
+{
+ "certo": "0.41.0",
+ "javascript_seconds": 0.213,
+ "profiles": [
+  {
+   "t": 3,
+   "p": 0,
+   "imported": {
+    "targets": 40,
+    "initial": 8,
+    "exclusions": 206,
+    "responses": 4584,
+    "choices": 22343,
+    "rounds": 6,
+    "bytes": 4598,
+    "make_seconds": 0.059,
+    "verify_seconds": 0.069,
+    "id": "e60b880cc6dd6acc"
+   },
+   "short": {
+    "targets": 40,
+    "initial": 8,
+    "exclusions": 63,
+    "responses": 1174,
+    "choices": 7594,
+    "rounds": 7,
+    "bytes": 2024,
+    "make_seconds": 0.623,
+    "verify_seconds": 0.019,
+    "id": "389dde205b86ebb7"
+   }
+  },
+  {
+   "t": 2,
+   "p": 0,
+   "imported": {
+    "targets": 20,
+    "initial": 12,
+    "exclusions": 56,
+    "responses": 372,
+    "choices": 1184,
+    "rounds": 3,
+    "bytes": 1761,
+    "make_seconds": 0.005,
+    "verify_seconds": 0.005,
+    "id": "70be70cce5e4c972"
+   },
+   "short": {
+    "targets": 20,
+    "initial": 12,
+    "exclusions": 8,
+    "responses": 48,
+    "choices": 128,
+    "rounds": 1,
+    "bytes": 986,
+    "make_seconds": 0.006,
+    "verify_seconds": 0.002,
+    "id": "20aef0b56eb04da6"
+   }
+  },
+  {
+   "t": 3,
+   "p": 1,
+   "imported": {
+    "targets": 20,
+    "initial": 6,
+    "exclusions": 70,
+    "responses": 658,
+    "choices": 1628,
+    "rounds": 4,
+    "bytes": 1990,
+    "make_seconds": 0.007,
+    "verify_seconds": 0.007,
+    "id": "f16496960b8ba897"
+   },
+   "short": {
+    "targets": 20,
+    "initial": 6,
+    "exclusions": 20,
+    "responses": 116,
+    "choices": 376,
+    "rounds": 5,
+    "bytes": 1191,
+    "make_seconds": 0.07,
+    "verify_seconds": 0.003,
+    "id": "9ce139c232a07e8a"
+   }
+  },
+  {
+   "t": 2,
+   "p": 1,
+   "imported": {
+    "targets": 8,
+    "initial": 6,
+    "exclusions": 14,
+    "responses": 44,
+    "choices": 74,
+    "rounds": 3,
+    "bytes": 1044,
+    "make_seconds": 0.001,
+    "verify_seconds": 0.001,
+    "id": "2bee48d15cc05c6a"
+   },
+   "short": {
+    "targets": 8,
+    "initial": 6,
+    "exclusions": 2,
+    "responses": 4,
+    "choices": 4,
+    "rounds": 1,
+    "bytes": 869,
+    "make_seconds": 0.001,
+    "verify_seconds": 0.0,
+    "id": "262d4d3952278b36"
+   }
+  }
+ ],
+ "negative": {
+  "dropped": 56,
+  "dropped_refused": 56,
+  "merged": 12,
+  "merged_refused": 12
+ },
+ "extremal": [
+  {
+   "example": "four signatures, mixed 3+3 bridge",
+   "orders": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "example": "five signatures, alternating single-double hexagon",
+   "orders": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ],
+    [
+     2,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "example": "six signatures, single ordinary edge",
+   "orders": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     1
+    ],
+    [
+     2,
+     1,
+     0
+    ]
+   ]
+  }
+ ],
+ "lean": {
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "files": [
+   {
+    "file": "Short30.lean",
+    "seconds": 7.5,
+    "said": "'TwoStars.Switch.progress30' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   },
+   {
+    "file": "Certo30.lean",
+    "seconds": 40.0,
+    "said": "'Certo.Closure.closed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   },
+   {
+    "file": "Short20.lean",
+    "seconds": 2.1,
+    "said": "'TwoStars.Switch.progress20' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   },
+   {
+    "file": "Certo20.lean",
+    "seconds": 2.6,
+    "said": "'Certo.Closure.closed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   },
+   {
+    "file": "Short31.lean",
+    "seconds": 2.2,
+    "said": "'TwoStars.Switch.progress31' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   },
+   {
+    "file": "Certo31.lean",
+    "seconds": 3.2,
+    "said": "'Certo.Closure.closed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   },
+   {
+    "file": "Short21.lean",
+    "seconds": 1.3,
+    "said": "'TwoStars.Switch.progress21' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   },
+   {
+    "file": "Certo21.lean",
+    "seconds": 1.2,
+    "said": "'Certo.Closure.closed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   }
+  ]
+ },
+ "ok": true
+}

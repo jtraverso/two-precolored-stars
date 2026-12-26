@@ -1,0 +1,171 @@
+{
+  "status": "PASS",
+  "version": "1.0",
+  "documents": {
+    "stars-en": {
+      "pages": 17,
+      "figures": 2,
+      "formula_segments": 638,
+      "unique_links": [
+        "https://arxiv.org/abs/1308.0480",
+        "https://arxiv.org/abs/1407.4339v3",
+        "https://arxiv.org/abs/1711.01066",
+        "https://arxiv.org/abs/1805.00260",
+        "https://cs.au.dk/~iannis/publ/C6-mfcs99.pdf",
+        "https://doi.org/10.1002/jgt.10088",
+        "https://doi.org/10.1002/jgt.3190140508",
+        "https://doi.org/10.1007/3-540-63165-8_205",
+        "https://doi.org/10.1016/S0095-8956(03)00073-X",
+        "https://doi.org/10.1016/S0304-0208(08)73556-4",
+        "https://doi.org/10.1112/jlms/s1-10.37.26",
+        "https://doi.org/10.5281/zenodo.23987251",
+        "https://doi.org/10.5281/zenodo.23987256",
+        "https://doi.org/10.5281/zenodo.24201563",
+        "https://doi.org/10.5281/zenodo.24521352",
+        "https://doi.org/10.5281/zenodo.25645081",
+        "https://github.com/jtraverso/certo-math/tree/v0.41.0",
+        "https://github.com/jtraverso/two-precolored-stars",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/(SICI)1097-0118(199710)26:2<73::AID-JGT2>3.0.CO;2-C",
+        "https://orcid.org/0009-0003-6068-4096",
+        "https://thomas.math.gatech.edu/PAP/reduce.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S030439750000400X",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "sha256": {
+        "01_manuscript/stars-en.md": "272cd971b079175d861787b190594776a33c2692d05e886424794fdcf9a07750",
+        "01_manuscript/stars-en.tex": "50333333ea488944911b5d7c4cf95d589289fb4d525e548490f62a11dc114b62",
+        "01_manuscript/stars-en.pdf": "d38988ea5072b7ca99cbb27399d137efb0685fa50eaadd729c8ca966a0e05adb",
+        "02_validation/v1.0/stars-en.log": "e68d87f40d30030a8359cb38b3fb3e50c6b63887c13cd0a66a59c8bbef323ad8",
+        "01_manuscript/figures/interiors.svg": "16afc81e7742b554f523f31e37004e650b3d7669e58c4e4f9b202272ca957d88",
+        "01_manuscript/figures/slots.svg": "3eec4e59d5d054a48aabc55130e00577cafc90408cc3293d9454ea64a866c12a",
+        "01_manuscript/figures/interiors.tex": "7805aac6c78fb19e7ad3620091d7378ddcd653b039f7b9bb73c3d3a8d71dd25c",
+        "01_manuscript/figures/slots.tex": "182ad97026c0ff19acd2f6d4dceb7a161f927a0903bc8a1ae3abb8db4488457f"
+      }
+    },
+    "stars-es": {
+      "pages": 19,
+      "figures": 2,
+      "formula_segments": 638,
+      "unique_links": [
+        "https://arxiv.org/abs/1308.0480",
+        "https://arxiv.org/abs/1407.4339v3",
+        "https://arxiv.org/abs/1711.01066",
+        "https://arxiv.org/abs/1805.00260",
+        "https://cs.au.dk/~iannis/publ/C6-mfcs99.pdf",
+        "https://doi.org/10.1002/jgt.10088",
+        "https://doi.org/10.1002/jgt.3190140508",
+        "https://doi.org/10.1007/3-540-63165-8_205",
+        "https://doi.org/10.1016/S0095-8956(03)00073-X",
+        "https://doi.org/10.1016/S0304-0208(08)73556-4",
+        "https://doi.org/10.1112/jlms/s1-10.37.26",
+        "https://doi.org/10.5281/zenodo.23987251",
+        "https://doi.org/10.5281/zenodo.23987256",
+        "https://doi.org/10.5281/zenodo.24201563",
+        "https://doi.org/10.5281/zenodo.24521352",
+        "https://doi.org/10.5281/zenodo.25645081",
+        "https://github.com/jtraverso/certo-math/tree/v0.41.0",
+        "https://github.com/jtraverso/two-precolored-stars",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/(SICI)1097-0118(199710)26:2<73::AID-JGT2>3.0.CO;2-C",
+        "https://orcid.org/0009-0003-6068-4096",
+        "https://thomas.math.gatech.edu/PAP/reduce.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S030439750000400X",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "sha256": {
+        "01_manuscript/stars-es.md": "ffbfdb1a3b046f36ea30af14d7ce0645148ded88524f39ddc5fb9ddcef433009",
+        "01_manuscript/stars-es.tex": "4234fab8276ef935da6120621eacfbba6306ec61fda7a17f8c7d8bbf5235c035",
+        "01_manuscript/stars-es.pdf": "7e0027667bf747786c7b4878d6455b2addee237a976c7b4222d5ba1a67873120",
+        "02_validation/v1.0/stars-es.log": "89a19bbe1f7a687ae3d854d5a7ca92e46d425666ec9126d3a3b2a1c501838516",
+        "01_manuscript/figures/interiors-es.svg": "3ee4b51b5f28a7cc37f8cd8b867804f65816e8e658cd4e682cce9aceefc4e06d",
+        "01_manuscript/figures/slots-es.svg": "1e74a16da31430766a5cb7500d3856c11703364689f8591d0314d9b39e77bf9a",
+        "01_manuscript/figures/interiors-es.tex": "39402de44e36261a05acd23946ddbb4ad7a3e86980025d1da02450f1d7a2943c",
+        "01_manuscript/figures/slots-es.tex": "b294fac885a7ba5eb15cb868e574a8960a1650f6fa780b22abe67bc5332d74a9"
+      }
+    },
+    "companion-en": {
+      "pages": 7,
+      "figures": 1,
+      "formula_segments": 127,
+      "unique_links": [
+        "https://doi.org/10.5281/zenodo.25645081",
+        "https://github.com/jtraverso/two-precolored-stars",
+        "https://orcid.org/0009-0003-6068-4096",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "sha256": {
+        "05_formalization/companion-en.md": "3226ca6b881eb0f4e2196e62d3183e1b29d4490103ad9a9c0fa1cde89068cb1d",
+        "05_formalization/companion-en.tex": "332f4b60f1ab78e36fa372c86e6c9f0acb8b238bee605d8b064f48f1e9f738dd",
+        "05_formalization/companion-en.pdf": "18cec839b4b39024fd29a05ddf402560e5ed69bdf1bbbf4d38a683e0b75ae2c4",
+        "02_validation/v1.0/companion-en.log": "a9bd552395d46e72c2d0a3af111178f160faaa5d517846ef1073a09525a2fb83",
+        "05_formalization/figures/search.svg": "db3f887e6ef1d67d5eed64bbbb4b747a53d9185597270484922a8f5f71352e28",
+        "05_formalization/figures/search.tex": "01df6ee19d83509bcdf7ff03048cbfdd0e0d5a1767d1b26fd659682b3992d95d"
+      }
+    },
+    "companion-es": {
+      "pages": 7,
+      "figures": 1,
+      "formula_segments": 127,
+      "unique_links": [
+        "https://doi.org/10.5281/zenodo.25645081",
+        "https://github.com/jtraverso/two-precolored-stars",
+        "https://orcid.org/0009-0003-6068-4096",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "sha256": {
+        "05_formalization/companion-es.md": "2d65fe60e3082a60940ffeb438ea63562b91941e6c5195d3e4dbb8c3eedc12ff",
+        "05_formalization/companion-es.tex": "df72c65d766948db3afdf00fe7777bbcdb37ba827ced7f75b8686d8f15c39b39",
+        "05_formalization/companion-es.pdf": "46d4a0d6a3db24215f471ac15a4d2e049c6b5e889c7a430034d923a9f4fd41b9",
+        "02_validation/v1.0/companion-es.log": "612e7b5d0183fd72036110f1a6108af4ff594c8255b7eecccddca602f24aa892",
+        "05_formalization/figures/search-es.svg": "5b8942107b3322f1b13758cc2a8c2c53300f8ad9e077a265bb509084aae7f27e",
+        "05_formalization/figures/search-es.tex": "41d320b87bae238a9ebc84cedd08bb2dd940d1d676713f59f154e28ada43173c"
+      }
+    },
+    "ledger-en": {
+      "pages": 1,
+      "figures": 0,
+      "formula_segments": 0,
+      "unique_links": [
+        "https://doi.org/10.5281/zenodo.25645081",
+        "https://github.com/jtraverso/two-precolored-stars",
+        "https://orcid.org/0009-0003-6068-4096",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "sha256": {
+        "06_proof_ledger/ledger-en.md": "45fae6c359f2f08032f7714a569586f2b89f0b5c3982c21361440d0c1b316a81",
+        "06_proof_ledger/ledger-en.tex": "dfb3b191371fc7d11ffa655e4759b9d8e32fff62b3aba9ffccc05e74721d386e",
+        "06_proof_ledger/ledger-en.pdf": "e77519c418da524bdd4198a41da36bb602f1461e0f92f399e85ab98e6fe933d0",
+        "02_validation/v1.0/ledger-en.log": "aec59078b30a14b6e2033646681f3ec4a0afc43649f3e2194b96f353d3df67ee"
+      }
+    },
+    "ledger-es": {
+      "pages": 1,
+      "figures": 0,
+      "formula_segments": 0,
+      "unique_links": [
+        "https://doi.org/10.5281/zenodo.25645081",
+        "https://github.com/jtraverso/two-precolored-stars",
+        "https://orcid.org/0009-0003-6068-4096",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "sha256": {
+        "06_proof_ledger/ledger-es.md": "efde74196a4aac2f1f6cdd81f43dc147d9e700602e49f82038d855fba0b34562",
+        "06_proof_ledger/ledger-es.tex": "5376317af7be59bbbade922d227173f9c5eb2e8d41c770416a5ae42ffa80bac0",
+        "06_proof_ledger/ledger-es.pdf": "e32c52182758cbce58b7839c64c09926251044440963edb44e32cfb3f51db2f3",
+        "02_validation/v1.0/ledger-es.log": "768612bd5c88a9ab9e0f7c20b0ebc01988447edc485f7ce0a7f3662faa18d134"
+      }
+    }
+  },
+  "archive_sha256": "48453e63a163311937e137fb26a0db7ade1e4717e197be7202336c58dbbb9385",
+  "records": {
+    "05_formalization/audit/freeze.json": "77299027c2acffd9e8fab3b189e55455f52a7d1ffa70154492fbae3ee3c3405b",
+    "05_formalization/audit/lean.log": "819f2938099d357c314868252b0f1dd2f48fd5ab04312d981a7897743ed01597",
+    "05_formalization/lean/Paper.lean": "84c4d9d6a48b1b79158fc6a2bb71d9e0313f195b5e2c5653b79dba9fba7deccf",
+    "05_formalization/audit/s6-certificate.json": "191f37857790d822d321dbde91b1b801193229f4924cf112a3dc96f216b8960b",
+    "05_formalization/verify.py": "bcefaba161fa271b63e5469baa40bc3a8a3832aabb8b994adf73c916d8095cf8",
+    "03_reproducibility/attach.py": "de007bcc6085527c3b8687ba5118156cd0f6b448979d8efbfb5b756a0ed65e74",
+    "03_reproducibility/draw.py": "f949d5923c3b1fd3329dcfcad8ad2688ba3d36808bcc1efa149ae00e3b27571c",
+    "03_reproducibility/typeset.py": "83dd8f89cfcf2f2f759a27788b6618815f90cca6bca663439e60e624ed549898",
+    "03_reproducibility/verify.py": "5a31aec96b7c03e94c0d8f5550051e542f3c72e0e34fcab59872ad04e2e54397",
+    "03_reproducibility/layout.tex": "9533409001b8015d371b195417538ee8448f02ec68d3f60ccbd0c495d54fbe4e"
+  }
+}

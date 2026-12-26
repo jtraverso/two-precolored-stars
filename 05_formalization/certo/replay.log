@@ -1,0 +1,54 @@
+[ok] the JavaScript verifier reproduces its frozen report
+[ok] 30 imported: closed
+[ok] 30 imported: verified from the file, complete, no solver
+[ok] 30 imported: it is about this spec
+[ok] 30: the counts asked for (40, 8, 206, 4584, 22343)
+[ok] 30: the same counts as the JavaScript verifier
+[ok] 30: Trace30.lean reproduced byte for byte
+[ok] 30 short: closed
+[ok] 30 short: verified from the file, complete, no solver
+[ok] 30 short: it is about this spec
+[ok] 20 imported: closed
+[ok] 20 imported: verified from the file, complete, no solver
+[ok] 20 imported: it is about this spec
+[ok] 20: the counts asked for (20, 12, 56, 372, 1184)
+[ok] 20: the same counts as the JavaScript verifier
+[ok] 20: Trace20.lean reproduced byte for byte
+[ok] 20 short: closed
+[ok] 20 short: verified from the file, complete, no solver
+[ok] 20 short: it is about this spec
+[ok] 31 imported: closed
+[ok] 31 imported: verified from the file, complete, no solver
+[ok] 31 imported: it is about this spec
+[ok] 31: the counts asked for (20, 6, 70, 658, 1628)
+[ok] 31: the same counts as the JavaScript verifier
+[ok] 31: Trace31.lean reproduced byte for byte
+[ok] 31 short: closed
+[ok] 31 short: verified from the file, complete, no solver
+[ok] 31 short: it is about this spec
+[ok] 21 imported: closed
+[ok] 21 imported: verified from the file, complete, no solver
+[ok] 21 imported: it is about this spec
+[ok] 21: the counts asked for (8, 6, 14, 44, 74)
+[ok] 21: the same counts as the JavaScript verifier
+[ok] 21: Trace21.lean reproduced byte for byte
+[ok] 21 short: closed
+[ok] 21 short: verified from the file, complete, no solver
+[ok] 21 short: it is about this spec
+[ok] totals [88, 32, 346, 5658, 25229]
+[ok] every target left out is noticed (56)
+[ok] every pair of rounds merged is refused (12)
+[ok] four signatures, mixed 3+3 bridge: exactly 4 orders extend, the same ones
+[ok] five signatures, alternating single-double hexagon: exactly 5 orders extend, the same ones
+[ok] six signatures, single ordinary edge: exactly 6 orders extend, the same ones
+[ok] Short30.lean compiles, standard axioms only
+[ok] Certo30.lean compiles, standard axioms only
+[ok] Short20.lean compiles, standard axioms only
+[ok] Certo20.lean compiles, standard axioms only
+[ok] Short31.lean compiles, standard axioms only
+[ok] Certo31.lean compiles, standard axioms only
+[ok] Short21.lean compiles, standard axioms only
+[ok] Certo21.lean compiles, standard axioms only
+[ok] the paper folder is untouched
+
+0 problem(s)

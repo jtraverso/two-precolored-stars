@@ -1,0 +1,9 @@
+PASS manuscript table, citations and finite replay
+PASS CERTO traces, three examples and counts
+PASS 9,216 labeled joins including the two-order example
+PASS single path coverage, 202 pairings and depth 5
+PASS five supplementary axiom records
+PASS all 95 local Lean files in audit import closure and eight required endpoints
+PASS recorded audit of 362 declarations, including 360 local
+Axioms: ['Classical.choice', 'Quot.sound', 'propext']
+PASS clean project record, 108 module results, available source/object hashes and bound axiom log

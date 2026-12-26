@@ -1,0 +1,66 @@
+{
+  "title": "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs",
+  "author": "Juan Pablo Traverso Gianini",
+  "version": "1.0",
+  "doi": "10.5281/zenodo.25645081",
+  "repository": "https://github.com/jtraverso/two-precolored-stars",
+  "documents": [
+    {
+      "name": "Paper",
+      "language": "en",
+      "files": [
+        "01_manuscript/stars-en.md",
+        "01_manuscript/stars-en.tex",
+        "01_manuscript/stars-en.pdf"
+      ]
+    },
+    {
+      "name": "Paper",
+      "language": "es",
+      "files": [
+        "01_manuscript/stars-es.md",
+        "01_manuscript/stars-es.tex",
+        "01_manuscript/stars-es.pdf"
+      ]
+    },
+    {
+      "name": "Proof companion",
+      "language": "en",
+      "files": [
+        "05_formalization/companion-en.md",
+        "05_formalization/companion-en.tex",
+        "05_formalization/companion-en.pdf"
+      ]
+    },
+    {
+      "name": "Proof companion",
+      "language": "es",
+      "files": [
+        "05_formalization/companion-es.md",
+        "05_formalization/companion-es.tex",
+        "05_formalization/companion-es.pdf"
+      ]
+    },
+    {
+      "name": "Proof ledger",
+      "language": "en",
+      "files": [
+        "06_proof_ledger/ledger-en.md",
+        "06_proof_ledger/ledger-en.tex",
+        "06_proof_ledger/ledger-en.pdf"
+      ]
+    },
+    {
+      "name": "Proof ledger",
+      "language": "es",
+      "files": [
+        "06_proof_ledger/ledger-es.md",
+        "06_proof_ledger/ledger-es.tex",
+        "06_proof_ledger/ledger-es.pdf"
+      ]
+    }
+  ],
+  "formalization": "05_formalization/FREEZE.json",
+  "audit": "02_validation/v1.0/report.json",
+  "checksums": "04_integrity/SHA256SUMS"
+}

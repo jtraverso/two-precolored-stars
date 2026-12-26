@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "version": "1.0",
+  "archive": "TwoStars-Lean-v1.0.zip",
+  "sha256": "48453e63a163311937e137fb26a0db7ade1e4717e197be7202336c58dbbb9385",
+  "files": 159,
+  "project": 95,
+  "dependency": 13,
+  "queried": 362,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "mathlib_cache": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "galvin_source": "84dcda4c2a760f2b52b7e813affe7e6968f8bfce",
+  "build": "audit/freeze.json",
+  "log_sha256": "819f2938099d357c314868252b0f1dd2f48fd5ab04312d981a7897743ed01597"
+}

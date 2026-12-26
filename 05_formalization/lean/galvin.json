@@ -1,0 +1,19 @@
+{
+  "revision": "84dcda4c2a760f2b52b7e813affe7e6968f8bfce",
+  "blobs": {
+    "GalvinLib/GaleShapley.lean": "5d3c9fc2af53b9c0d6f41f60bb5003e9aa62b7a5",
+    "GalvinLib/Galvin.lean": "730e20c95eca34645ecfc4d85b9b4d877187ae15",
+    "GalvinLib/Kernel.lean": "ff068be0d3b411506e285e034e9fd4a91fda50c6",
+    "GalvinLib/Orientation.lean": "9f8d6bdbb2f15f7adfb48243adac93befeb462b8",
+    "GalvinMultigraph/Gadget.lean": "8892dbe9dce3e27ff09ef08809d5e118810e602d",
+    "GalvinMultigraph/Main.lean": "4787ec9ab28674d1df5abab921a33de68eaea517",
+    "Konig/Basic.lean": "9ee330dadbcf11cc2a205116697b050cf078a853",
+    "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "LeanPool/Vizing/Basic.lean": "51e6c5a72fe41e3c07e20fb7c6a44975e2c2717a",
+    "LeanPool/Vizing/Endpoints.lean": "d806dfbd6030d64b0ee3a72fbd25baf06906108c",
+    "LeanPool/Vizing/Fan.lean": "9bfa0d3d8fa5e64ca61a5433ac6c178f1d10cb76",
+    "LeanPool/Vizing/Kempe.lean": "78ea3c62f388d6fe0ee0b54fb1a737527e2137e7",
+    "LeanPool/Vizing/Main.lean": "cac092c8801a63ae990414cf04f6c989764982b7",
+    "LeanPool/Vizing/Step.lean": "6923eac5e7669e612284e0544ddb7fe37f50e52e"
+  }
+}

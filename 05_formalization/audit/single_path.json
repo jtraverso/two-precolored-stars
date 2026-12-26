@@ -1,0 +1,152 @@
+{
+  "C": {
+    "word": "012120001001",
+    "colors": "03",
+    "pairings": 6,
+    "paths": {
+      "xy": {
+        "to": "B",
+        "reverse": false,
+        "rename": "0123"
+      }
+    }
+  },
+  "D": {
+    "word": "012120033033",
+    "colors": "13",
+    "pairings": 6,
+    "paths": {
+      "xy": {
+        "to": "B",
+        "reverse": false,
+        "rename": "0123"
+      }
+    }
+  },
+  "E": {
+    "word": "012123013001",
+    "colors": "03",
+    "pairings": 6,
+    "paths": {
+      "5y": {
+        "to": "B",
+        "reverse": false,
+        "rename": "0123"
+      },
+      "0y": {
+        "to": "B",
+        "reverse": false,
+        "rename": "3120"
+      }
+    }
+  },
+  "F": {
+    "word": "012123123012",
+    "colors": "03",
+    "pairings": 2,
+    "paths": {
+      "0x": {
+        "to": "B",
+        "reverse": false,
+        "rename": "3012"
+      },
+      "0y": {
+        "to": "A",
+        "reverse": false,
+        "rename": "3012"
+      }
+    }
+  },
+  "G": {
+    "word": "001123123001",
+    "colors": "03",
+    "pairings": 6,
+    "paths": {
+      "1y": {
+        "to": "F",
+        "reverse": false,
+        "rename": "0132"
+      },
+      "1x": {
+        "to": "E",
+        "reverse": false,
+        "rename": "0132"
+      }
+    }
+  },
+  "H": {
+    "word": "001123223002",
+    "colors": "12",
+    "pairings": 6,
+    "paths": {
+      "xy": {
+        "to": "G",
+        "reverse": false,
+        "rename": "0123"
+      },
+      "2x": {
+        "to": "G",
+        "reverse": false,
+        "rename": "0213"
+      }
+    }
+  },
+  "I": {
+    "word": "012123113011",
+    "colors": "01",
+    "pairings": 24,
+    "paths": {
+      "xy": {
+        "to": "E",
+        "reverse": false,
+        "rename": "0123"
+      },
+      "1y": {
+        "to": "H",
+        "reverse": false,
+        "rename": "0213"
+      }
+    }
+  },
+  "J": {
+    "word": "012120003003",
+    "colors": "13",
+    "pairings": 2,
+    "paths": {
+      "13": {
+        "to": "C",
+        "reverse": false,
+        "rename": "0321"
+      },
+      "1x": {
+        "to": "I",
+        "reverse": true,
+        "rename": "1023"
+      }
+    }
+  },
+  "K": {
+    "word": "012120000000",
+    "colors": "01",
+    "pairings": 120,
+    "paths": {
+      "xy": {
+        "to": "C",
+        "reverse": false,
+        "rename": "0123"
+      }
+    }
+  },
+  "L": {
+    "word": "012120333333",
+    "colors": "03",
+    "pairings": 24,
+    "paths": {
+      "xy": {
+        "to": "D",
+        "reverse": false,
+        "rename": "0123"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 116" width="668" height="232">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#183650"/></marker></defs>
+<rect x="32" y="8" width="230" height="32" rx="7" fill="#edf4f9" stroke="#9aafc2"/>
+<rect x="32" y="72" width="174" height="32" rx="7" fill="#edf4f9" stroke="#9aafc2"/>
+<text x="16" y="27.3" text-anchor="middle" font-family="serif" font-size="10">A</text>
+<text x="16" y="91.3" text-anchor="middle" font-family="serif" font-size="10">B</text>
+<circle cx="58" cy="24" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<circle cx="96" cy="88" r="3.2" fill="#ffffff" stroke="#172f44"/>
+<circle cx="135" cy="24" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<circle cx="174" cy="88" r="3.2" fill="#ffffff" stroke="#172f44"/>
+<circle cx="227" cy="24" r="3.2" fill="#224e6e" stroke="#172f44"/>
+<circle cx="302" cy="88" r="3.2" fill="#ffffff" stroke="#172f44"/>
+<path d="M61 29 L93 83" fill="none" stroke="#183650" stroke-width="1" marker-end="url(#tip)"/>
+<path d="M99 83 L132 29" fill="none" stroke="#183650" stroke-width="2.2" marker-end="url(#tip)"/>
+<path d="M138 29 L171 83" fill="none" stroke="#183650" stroke-width="1" marker-end="url(#tip)"/>
+<path d="M177 83 L223 29" fill="none" stroke="#183650" stroke-width="2.2" marker-end="url(#tip)"/>
+<text x="47" y="25.3" text-anchor="middle" font-family="serif" font-size="10">x</text>
+<text x="315" y="91.3" text-anchor="middle" font-family="serif" font-size="10">b</text>
+<text x="108" y="51.3" text-anchor="middle" font-family="serif" font-size="10">M</text>
+<text x="185" y="51.3" text-anchor="middle" font-family="serif" font-size="10">M</text>
+<path d="M231 27 Q264.5 56.0 298 85" fill="none" stroke="#a0371b" stroke-width="1.1" stroke-dasharray="4 2"/>
+</svg>
