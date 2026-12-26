@@ -5,7 +5,7 @@
     "stars-en": {
       "pages": 18,
       "figures": 2,
-      "formula_segments": 644,
+      "formula_segments": 642,
       "unique_links": [
         "https://arxiv.org/abs/1308.0480",
         "https://arxiv.org/abs/1711.01066",
@@ -25,7 +25,7 @@
         "https://doi.org/10.5281/zenodo.25645081",
         "https://github.com/jtraverso/certo-math/tree/v0.41.0",
         "https://github.com/jtraverso/two-precolored-stars",
-        "https://github.com/jtraverso/two-precolored-stars/blob/main/05_formalization/companion-en.pdf",
+        "https://github.com/jtraverso/two-precolored-stars/blob/v1.0/05_formalization/companion-en.pdf",
         "https://onlinelibrary.wiley.com/doi/abs/10.1002/(SICI)1097-0118(199710)26:2<73::AID-JGT2>3.0.CO;2-C",
         "https://orcid.org/0009-0003-6068-4096",
         "https://thomas.math.gatech.edu/PAP/reduce.pdf",
@@ -33,10 +33,10 @@
         "mailto:jtraverso@gmail.com"
       ],
       "sha256": {
-        "01_manuscript/stars-en.md": "7885784bd158d4e528344d232955c2ea865ece94d354a335fa767e0a89262434",
-        "01_manuscript/stars-en.tex": "ab87fd4c0a6a15d8a5afa5a2457de2ac124f9de4a5cb566a6a47fe3377c00486",
-        "01_manuscript/stars-en.pdf": "80b252121e5891260e328b7ac6bb72e0be8122eb85984b03a7ebb3cccc62a7b0",
-        "02_validation/v1.0/stars-en.log": "ba1355f8c9d6f910d30255a461ea255d058442c6b7c8de7f01809a5f8e1cebde",
+        "01_manuscript/stars-en.md": "7f86f9f86c3aeb067e1b0e6654b328f054a132e9273619948c08661873344a76",
+        "01_manuscript/stars-en.tex": "65a1911c0834d27d8864352c3e1585d894f6975098dd73df1e46317feabdc93c",
+        "01_manuscript/stars-en.pdf": "85d6caedbd89ff775f4be6b7f2848b1ea6e8d1fe801271cfb66ed0b98c209920",
+        "02_validation/v1.0/stars-en.log": "6c4bbc38a75044fc425cb3ff1fae62d4331469480249813b404178d7ed9f8d31",
         "01_manuscript/figures/interiors.svg": "16afc81e7742b554f523f31e37004e650b3d7669e58c4e4f9b202272ca957d88",
         "01_manuscript/figures/slots.svg": "3eec4e59d5d054a48aabc55130e00577cafc90408cc3293d9454ea64a866c12a",
         "01_manuscript/figures/interiors.tex": "7805aac6c78fb19e7ad3620091d7378ddcd653b039f7b9bb73c3d3a8d71dd25c",
@@ -46,7 +46,7 @@
     "stars-es": {
       "pages": 19,
       "figures": 2,
-      "formula_segments": 644,
+      "formula_segments": 642,
       "unique_links": [
         "https://arxiv.org/abs/1308.0480",
         "https://arxiv.org/abs/1711.01066",
@@ -66,7 +66,7 @@
         "https://doi.org/10.5281/zenodo.25645081",
         "https://github.com/jtraverso/certo-math/tree/v0.41.0",
         "https://github.com/jtraverso/two-precolored-stars",
-        "https://github.com/jtraverso/two-precolored-stars/blob/main/05_formalization/companion-es.pdf",
+        "https://github.com/jtraverso/two-precolored-stars/blob/v1.0/05_formalization/companion-es.pdf",
         "https://onlinelibrary.wiley.com/doi/abs/10.1002/(SICI)1097-0118(199710)26:2<73::AID-JGT2>3.0.CO;2-C",
         "https://orcid.org/0009-0003-6068-4096",
         "https://thomas.math.gatech.edu/PAP/reduce.pdf",
@@ -74,10 +74,10 @@
         "mailto:jtraverso@gmail.com"
       ],
       "sha256": {
-        "01_manuscript/stars-es.md": "76bc92b552afc4e0314f8f67dd210c9c246b2a10d1de1b5d5fb07925e086436d",
-        "01_manuscript/stars-es.tex": "d2f199d87b75abc86808914cfd34fa91c47de8104a39f662944eb0b3e5d2795c",
-        "01_manuscript/stars-es.pdf": "e9c70ef97ba05a98047bd0ed7fd30dadb12c314eb1b1399e4ebc6e0ec2652fac",
-        "02_validation/v1.0/stars-es.log": "0a75d1397f242f2579ced4f8f56312a912e3963c7281f133bace7b0d60ce43d2",
+        "01_manuscript/stars-es.md": "e8b39afbcb6e7612003840b5d0b5af374743880fd39c2ac3110e80d54ec558d9",
+        "01_manuscript/stars-es.tex": "d56ca4eac0fd17cdeda753c125be48ebfb979502d057f626fed4ccc915c2ee22",
+        "01_manuscript/stars-es.pdf": "9cad72673ff2d256ec3a8104d45a90b881134d32660a6d181b87643fd5dad7b6",
+        "02_validation/v1.0/stars-es.log": "a975bc041b653d1f0ce40179e6459fd8b15a48acfbc68f2aada0d4c46aac2110",
         "01_manuscript/figures/interiors-es.svg": "3ee4b51b5f28a7cc37f8cd8b867804f65816e8e658cd4e682cce9aceefc4e06d",
         "01_manuscript/figures/slots-es.svg": "1e74a16da31430766a5cb7500d3856c11703364689f8591d0314d9b39e77bf9a",
         "01_manuscript/figures/interiors-es.tex": "39402de44e36261a05acd23946ddbb4ad7a3e86980025d1da02450f1d7a2943c",
@@ -87,7 +87,7 @@
     "companion-en": {
       "pages": 7,
       "figures": 1,
-      "formula_segments": 151,
+      "formula_segments": 147,
       "unique_links": [
         "https://doi.org/10.5281/zenodo.25645081",
         "https://github.com/jtraverso/two-precolored-stars",
@@ -95,10 +95,10 @@
         "mailto:jtraverso@gmail.com"
       ],
       "sha256": {
-        "05_formalization/companion-en.md": "2b997e4673bf4ad85af8e8c26d5abed0d3b3b23e520c3e2d433034e98ee18b2d",
-        "05_formalization/companion-en.tex": "aea8d6f05e1e0ed73260a763a338c563d1d0e13d14f5ec36d2ebd0bb440f616f",
-        "05_formalization/companion-en.pdf": "f8881eb67f743d389a13b2e221771451a0edc79d0d23ed2ade31893cc97fa666",
-        "02_validation/v1.0/companion-en.log": "3c219e1c00104ef461b6f1d15b4f0e6bbe1734eb17f652810502161a7d65c055",
+        "05_formalization/companion-en.md": "0e2c09fa502d58fb5f3b845f3fb6bd5d77934c04104bae175610a5d79a56defd",
+        "05_formalization/companion-en.tex": "3e3f50ad705c4aa5103d339eb351909babe6e26b640302bee04257d12701af21",
+        "05_formalization/companion-en.pdf": "7241ae11699caa77ade6f2f3dbe7017264c5e68d097ac2068833e19556476053",
+        "02_validation/v1.0/companion-en.log": "3d92d351253310c8798aa73f14671584e236e00bdd58a8905fa68375aecb0c18",
         "05_formalization/figures/search.svg": "db3f887e6ef1d67d5eed64bbbb4b747a53d9185597270484922a8f5f71352e28",
         "05_formalization/figures/search.tex": "01df6ee19d83509bcdf7ff03048cbfdd0e0d5a1767d1b26fd659682b3992d95d"
       }
@@ -106,7 +106,7 @@
     "companion-es": {
       "pages": 8,
       "figures": 1,
-      "formula_segments": 151,
+      "formula_segments": 147,
       "unique_links": [
         "https://doi.org/10.5281/zenodo.25645081",
         "https://github.com/jtraverso/two-precolored-stars",
@@ -114,10 +114,10 @@
         "mailto:jtraverso@gmail.com"
       ],
       "sha256": {
-        "05_formalization/companion-es.md": "da883700ed0e3af4b85aac34468a49fb73f3c2a4368db8abddb0969da3b7377b",
-        "05_formalization/companion-es.tex": "a62a34553ea3633067b15966702f82a7863b42500930b11bc5ee9f0172133867",
-        "05_formalization/companion-es.pdf": "b77cac162cc36db72358e4e45ecbc07fdbe13fe9e08802e1750177723339568c",
-        "02_validation/v1.0/companion-es.log": "4aa3e7f683ccef6442dab45361b681ed694d34d573f733472f3e903720391893",
+        "05_formalization/companion-es.md": "3b94f49a030c6d08cdfb926fb53d86f7c7b8cd1cefa1243c73398afc3ab317e7",
+        "05_formalization/companion-es.tex": "11268c64fe9f887e80f56bc2e113cdb819dec2f037119412208802676512504f",
+        "05_formalization/companion-es.pdf": "77f7b0537b488cc111f4ac8c11c177a785ef644cb438c8b6675c8edfcb34bef2",
+        "02_validation/v1.0/companion-es.log": "2b73be04c52640ed716344683b3f23725a8be17723e79282fa7c87c53b2547dd",
         "05_formalization/figures/search-es.svg": "5b8942107b3322f1b13758cc2a8c2c53300f8ad9e077a265bb509084aae7f27e",
         "05_formalization/figures/search-es.tex": "41d320b87bae238a9ebc84cedd08bb2dd940d1d676713f59f154e28ada43173c"
       }
@@ -169,7 +169,7 @@
     "03_reproducibility/draw.py": "f949d5923c3b1fd3329dcfcad8ad2688ba3d36808bcc1efa149ae00e3b27571c",
     "03_reproducibility/small_interiors.py": "ed94a0eee89d4c6899578bb72c911c53ce68504e8b3652c7c461974d82a5e291",
     "03_reproducibility/typeset.py": "1683a0601d0127fede9ecff8f394cbd984db5c4edcb91a0e6e30999000ae5cf0",
-    "03_reproducibility/verify.py": "9a9271060799337f5a2bf69967e23d2f1cd569e06b8e0ca822d32e0f5d0fb227",
+    "03_reproducibility/verify.py": "70c1742490300d2309f47e1bde1efc06f6db68fca4c3a8149ea909b9ad572b0d",
     "03_reproducibility/layout.tex": "9533409001b8015d371b195417538ee8448f02ec68d3f60ccbd0c495d54fbe4e"
   }
 }

@@ -324,8 +324,8 @@ La Tabla 2 enumera los siete objetivos $A,B,C,D,J,K,L$ y cinco palabras intermed
 
 | Fila | Originales | Corte izq. | Corte der. | Colores | Camino y destino |
 |---|---|---|---|---|---|
-| $A$ | 012 120 | 012 | 012 | -- | se extiende |
-| $B$ | 012 120 | 013 | 013 | -- | se extiende |
+| $A$ | 012 120 | 012 | 012 | — | se extiende |
+| $B$ | 012 120 | 013 | 013 | — | se extiende |
 | $C$ | 012 120 | 001 | 001 | 03 | $x_0y_0\to B$ |
 | $D$ | 012 120 | 033 | 033 | 13 | $x_3y_3\to B$ |
 | $E$ | 012 123 | 013 | 001 | 03 | $0y_0\to B$, $5y_0\to B$ |
@@ -345,7 +345,7 @@ Para comprobar el destino, cambiemos los dos colores de los extremos y leamos la
 
 ### 6.5. Una comprobación independiente de los cuatro perfiles
 
-Para verificar la Tabla 2 necesitamos una fila por órbita de objetivos. En las filas que no se extienden directamente, todo emparejamiento permitido debe ofrecer un intercambio que lleve a una fila anterior. Partimos de ambos órdenes cíclicos y de las $4^3$ ternas ordenadas del corte para cada uno. Al ordenar cada terna y aplicar las simetrías de la Sección 6.4 quedan las siete filas objetivo. En cada una de las diez filas que requieren un intercambio, emparejamos el primer extremo disponible con cada pareja que permite (4) y repetimos el proceso con los extremos restantes. En cada uno de los 202 emparejamientos resultantes, al menos un intercambio de la tabla lleva a una fila anterior. El [companion de formalización](https://github.com/jtraverso/two-precolored-stars/blob/main/05_formalization/companion-es.pdf), disponible en el repositorio del proyecto, registra esta comprobación por separado del cálculo siguiente.
+Para verificar la Tabla 2 necesitamos una fila por órbita de objetivos. En las filas que no se extienden directamente, todo emparejamiento permitido debe ofrecer un intercambio que lleve a una fila anterior. Partimos de ambos órdenes cíclicos y de las $4^3$ ternas ordenadas del corte para cada uno. Al ordenar cada terna y aplicar las simetrías de la Sección 6.4 quedan las siete filas objetivo. En cada una de las diez filas que requieren un intercambio, emparejamos el primer extremo disponible con cada pareja que permite (4) y repetimos el proceso con los extremos restantes. En cada uno de los 202 emparejamientos resultantes, al menos un intercambio de la tabla lleva a una fila anterior. El [companion de formalización](https://github.com/jtraverso/two-precolored-stars/blob/v1.0/05_formalization/companion-es.pdf), disponible en el repositorio del proyecto, registra esta comprobación por separado del cálculo siguiente.
 
 Para una comprobación independiente conservamos los cuatro perfiles y mantenemos fijos los índices originales. En cada perfil CERTO [16] construye su propia lista $T$ de objetivos antes de leer las exclusiones. Para cada uno de los dos órdenes cíclicos de (3) recorre las $4^{t-p}$ listas ordenadas de colores de las aristas virtuales. Copia cada lista en ambos cortes y, si $p=1$, añade el color trasladado al corte izquierdo. Normaliza cada palabra como en la Sección 6.1 y conserva un representante de cada órbita. En esta enumeración aparece todo multiconjunto de tamaño $t-p$. Un objetivo es extensible precisamente cuando su corte izquierdo contiene $t$ colores distintos.
 
@@ -421,7 +421,7 @@ Para las aristas rojas identifiquemos por parejas arbitrarias los cuatro vértic
 
 Un puente mixto detecta exactamente cuándo se extienden cuatro órdenes. Con cinco órdenes aparece toda correspondencia prescrita, por lo que la obstrucción afecta a una permutación completa. ¿Qué rasgo del interior distingue cinco órdenes de seis? En particular, ¿se extienden los seis si de todo subconjunto propio no vacío de los vértices interiores salen al menos tres aristas ordinarias?
 
-Para $3,4,5$ vértices por lado, numerando primero los vértices con puerto, exactamente $1$, $159$ y $47\,091$ matrices de multiplicidades, respectivamente, satisfacen esta condición de corte. En el último caso, al permutar de manera independiente los dos vértices sin puerto de cada lado quedan $11\,895$ órbitas. La comprobación exhaustiva mediante emparejamientos de la Sección 6 del companion confirma que los seis órdenes se extienden en cada matriz.
+Para $3,4,5$ vértices por lado, numerando primero los vértices con puerto, exactamente $1$, $159$ y 47,091 matrices de multiplicidades, respectivamente, satisfacen esta condición de corte. En el último caso, al permutar de manera independiente los dos vértices sin puerto de cada lado quedan 11,895 órbitas. La comprobación exhaustiva de la Sección 6 del companion confirma que los seis órdenes se extienden en cada matriz.
 
 ## Verificación formal
 
@@ -475,4 +475,4 @@ El autor utilizó ChatGPT y Codex, de OpenAI, para explorar argumentos, editar e
 
 [18] J. Fiala, [NP completeness of the edge precoloring extension problem on bipartite graphs](https://doi.org/10.1002/jgt.10088), *Journal of Graph Theory* 43 (2003), 156–160.
 
-[19] K. Edwards, A. Girão, J. van den Heuvel, R. J. Kang, G. J. Puleo, and J.-S. Sereni, [Extension from precoloured sets of edges](https://doi.org/10.37236/6303), *Electronic Journal of Combinatorics* 25(3) (2018), P3.1. DOI 10.37236/6303.
+[19] K. Edwards, A. Girão, J. van den Heuvel, R. J. Kang, G. J. Puleo, and J.-S. Sereni, [Extension from precoloured sets of edges](https://doi.org/10.37236/6303), *Electronic Journal of Combinatorics* 25(3) (2018), P3.1.

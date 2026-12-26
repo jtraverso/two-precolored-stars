@@ -71,7 +71,7 @@ for dir,stem,count in [(m,'stars',2),(f,'companion',1),(Path('06_proof_ledger'),
         assert d.metadata['author']=='Juan Pablo Traverso Gianini'
         assert ('palettes' if lang=='en' else 'paletas') in d.metadata['keywords']
         if stem=='stars':
-            assert 'https://github.com/jtraverso/two-precolored-stars/blob/main/05_formalization/companion-'+lang+'.pdf' in links
+            assert 'https://github.com/jtraverso/two-precolored-stars/blob/v1.0/05_formalization/companion-'+lang+'.pdf' in links
             assert 'https://doi.org/10.37236/6303' in links
         assert all(len(pg.get_text().strip())>250 for pg in d),name
         assert all(27 < box[0] and box[2] < pg.rect.width-27 and box[1]>15 and box[3]<pg.rect.height-9 for pg in d for box in pg.get_text('blocks')),name

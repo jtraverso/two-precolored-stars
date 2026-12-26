@@ -342,8 +342,8 @@ Table 2 lists the seven targets \(A,B,C,D,J,K,L\) and five intermediate words. I
 \caption{Single path switches for the enlarged profile.}\medskip
 \begin{tabular}{@{}cccccl@{}}\toprule
 Row & Originals & Left cut & Right cut & Colors & Path and resulting row\\\midrule
-$A$ & 012 120 & 012 & 012 & -- & lifts\\
-$B$ & 012 120 & 013 & 013 & -- & lifts\\
+$A$ & 012 120 & 012 & 012 & — & lifts\\
+$B$ & 012 120 & 013 & 013 & — & lifts\\
 $C$ & 012 120 & 001 & 001 & 03 & $x_0y_0\to B$\\
 $D$ & 012 120 & 033 & 033 & 13 & $x_3y_3\to B$\\
 $E$ & 012 123 & 013 & 001 & 03 & $0y_0\to B$, $5y_0\to B$\\
@@ -364,7 +364,7 @@ To check a destination, change the two end colors and read the three original co
 
 \subsubsection{6.5. An independent check of all four profiles}\label{an-independent-check-of-all-four-profiles}
 
-We check that Table 2 covers every target orbit. In each row that does not lift directly, every allowed pairing must admit a switch to an earlier row. Start with both cyclic orders and all \(4^3\) ordered cut triples for each. Sorting each triple and applying the symmetries of Section 6.4 leaves the seven target rows. For each of the ten rows requiring a switch, pair the first available end with each partner allowed by (4) and repeat on the remaining ends. In each of the 202 resulting pairings at least one listed switch leads to an earlier row. The \href{https://github.com/jtraverso/two-precolored-stars/blob/main/05_formalization/companion-en.pdf}{formal companion}, available in the project repository, records this check separately from the calculation below.
+We check that Table 2 covers every target orbit. In each row that does not lift directly, every allowed pairing must admit a switch to an earlier row. Start with both cyclic orders and all \(4^3\) ordered cut triples for each. Sorting each triple and applying the symmetries of Section 6.4 leaves the seven target rows. For each of the ten rows requiring a switch, pair the first available end with each partner allowed by (4) and repeat on the remaining ends. In each of the 202 resulting pairings at least one listed switch leads to an earlier row. The \href{https://github.com/jtraverso/two-precolored-stars/blob/v1.0/05_formalization/companion-en.pdf}{formal companion}, available in the project repository, records this check separately from the calculation below.
 
 For an independent check we retain all four profiles and keep the original indices fixed. For each one CERTO {[}16{]} builds its own list \(T\) of targets before reading the exclusions. For each of the two cyclic orders in (3), it runs through all \(4^{t-p}\) ordered lists of colors on the virtual edges. It copies each list to both cuts and, if \(p=1\), adds the relocated color to the left cut. It normalizes each word as in Section 6.1 and keeps one representative of each orbit. Every multiset of size \(t-p\) occurs in this enumeration. A target is liftable precisely when its left cut contains \(t\) distinct colors.
 
@@ -441,7 +441,7 @@ For the red edges, identify the four vertices of \(U\) in arbitrary pairs. They 
 
 A mixed bridge detects exactly when four orders extend. With five orders, every prescribed correspondence occurs, so the obstruction concerns an entire permutation. What feature of the interior distinguishes five orders from six? In particular, do all six extend if at least three ordinary edges leave every nonempty proper subset of the interior vertices?
 
-With \(3,4,5\) vertices per side and the port vertices labeled first, exactly \(1\), \(159\), and \(47\,091\) multiplicity matrices, respectively, satisfy this cut condition. In the last case, swapping the two vertices without ports independently on each side leaves \(11\,895\) orbits. All six orders extend for every matrix by the exhaustive matching test in Section 6 of the companion.
+With \(3,4,5\) vertices per side and the port vertices labeled first, exactly \(1\), \(159\), and 47,091 multiplicity matrices, respectively, satisfy this cut condition. In the last case, swapping the two vertices without ports independently on each side leaves 11,895 orbits. The exhaustive extension check in Section 6 of the companion confirms that all six orders extend for every matrix.
 
 \subsection{Formal verification}\label{formal-verification}
 
@@ -495,6 +495,6 @@ The author used ChatGPT and Codex, by OpenAI, to explore arguments, edit the man
 
 {[}18{]} J. Fiala, \href{https://doi.org/10.1002/jgt.10088}{NP completeness of the edge precoloring extension problem on bipartite graphs}, \emph{Journal of Graph Theory} 43 (2003), 156--160.
 
-{[}19{]} K. Edwards, A. Girão, J. van den Heuvel, R. J. Kang, G. J. Puleo, and J.-S. Sereni, \href{https://doi.org/10.37236/6303}{Extension from precoloured sets of edges}, \emph{Electronic Journal of Combinatorics} 25(3) (2018), P3.1. DOI 10.37236/6303.
+{[}19{]} K. Edwards, A. Girão, J. van den Heuvel, R. J. Kang, G. J. Puleo, and J.-S. Sereni, \href{https://doi.org/10.37236/6303}{Extension from precoloured sets of edges}, \emph{Electronic Journal of Combinatorics} 25(3) (2018), P3.1.
 
 \end{document}

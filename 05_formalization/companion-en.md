@@ -166,6 +166,6 @@ Taking complements reduces the test to one or two rows. If $X$ is empty or full,
 
 For each order, permute the first three columns so that corresponding ports have equal indices. Each port color matches all vertices except its two port endpoints. The fourth color matches all vertices. Thus the matrix must be a sum of three matching matrices, each omitting its own pair, and one permutation matrix. Conversely, assign the contributions in each cell to distinct parallel edges. Each summand then supplies its color class, so this test is sufficient as well.
 
-We obtain $1$, $159$, and $47\,091$ matrices. For $n=5$, independent swaps of the last two rows and columns give $9$ orbits of size one, $231$ of size two, and $11\,655$ of size four. These account for all $11\,895$ orbits. The program tests all six orders on each labeled matrix regardless of its orbit. All $283\,506$ tests succeed.
+We obtain $1$, $159$, and 47,091 matrices. For $n=5$, independent swaps of the last two rows and columns give $9$ orbits of size one, $231$ of size two, and 11,655 of size four. These account for all 11,895 orbits. The program tests all six orders on each labeled matrix regardless of its orbit. All 283,506 tests succeed.
 
 **Use of computational tools.** The author used ChatGPT and Codex to help develop proofs, verification programs, and exposition. The accompanying records distinguish the written alternatives, the checked declarations and the computational tests. The author is responsible for the arguments and their presentation.
