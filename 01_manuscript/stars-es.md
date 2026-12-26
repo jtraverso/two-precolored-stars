@@ -32,7 +32,7 @@ Un puente del grafo ordinario de $K$ es *mixto* si al retirarlo queda una compon
 
 #### Teorema 1.1
 
-Sean $u,v$ dos vértices adyacentes unidos por una sola arista en un multigrafo bipartito finito 4-regular $G$. Supongamos que $K=G-\{u,v\}$ es conexo, con los seis extremos expuestos etiquetados como arriba. Entonces $F(K)$ contiene al menos dos permutaciones pares y dos impares. Se extienden exactamente cuatro órdenes si y solo si $K$ tiene un puente mixto. Si no lo tiene, se extienden al menos cinco. Cada uno de los valores $4,5,6$ se alcanza, y ambas cotas inferiores se alcanzan en grafos simples arbitrariamente grandes con seis vértices de unión distintos.
+Sean $u,v$ dos vértices adyacentes unidos por una sola arista en un multigrafo bipartito finito 4-regular $G$. Supongamos que el grafo ordinario $G-\{u,v\}$ es conexo. Denotemos por $K$ este grafo con los seis extremos expuestos etiquetados como antes. Entonces $F(K)$ contiene al menos dos permutaciones pares y dos impares. Se extienden exactamente cuatro órdenes si y solo si $K$ tiene un puente mixto. Si no lo tiene, se extienden al menos cinco. Cada uno de los valores $4,5,6$ se alcanza, y ambas cotas inferiores se alcanzan en grafos simples arbitrariamente grandes con seis vértices de unión distintos.
 
 El puente del teorema pertenece al grafo que queda al suprimir $u,v$. En $G$ puede haber caminos que lo eviten pasando por las estrellas. La conexidad es esencial. Tomemos tres pares disjuntos de vértices con tres aristas paralelas en cada par y pongamos un puerto en cada vértice. En cada componente los dos puertos deben tener el mismo color. Las tres parejas determinan entonces un único orden.
 
@@ -40,7 +40,7 @@ El puente del teorema pertenece al grafo que queda al suprimir $u,v$. En $G$ pue
 
 ### 1.1. Preguntas afines
 
-La pregunta surgió al estudiar cómo prescribir el número de bloques de cada tipo en sistemas de ternas de Steiner bicoloreados. Los dos primeros papers de la serie Colbourn–Dinitz–Rosa (CDR) tratan el espectro para órdenes grandes [13] y la existencia para todo orden admisible [14]. El tercero estudia los recuentos interiores prescritos para un número fijo de colores [15]. En el trabajo en curso sobre los casos pendientes del espectro con tres colores (CDR IV), una dificultad local consiste en conciliar elecciones de colores hechas en piezas distintas de una construcción. Aquí aislamos el problema de extensión en dos estrellas. Sus hipótesis se refieren únicamente al multigrafo bipartito.
+La pregunta surgió al estudiar cómo prescribir el número de bloques de cada tipo en sistemas de ternas de Steiner bicoloreados. Los dos primeros artículos de la serie Colbourn–Dinitz–Rosa (CDR) tratan el espectro para órdenes grandes [13] y la existencia para todo orden admisible [14]. El tercero estudia los recuentos interiores prescritos para un número fijo de colores [15]. En el trabajo en curso sobre los casos pendientes del espectro con tres colores (CDR IV), una dificultad local consiste en conciliar elecciones de colores hechas en piezas distintas de una construcción. Aquí aislamos el problema de extensión en dos estrellas. Sus hipótesis se refieren únicamente al multigrafo bipartito.
 
 Hilton y Rodger [2, Teorema 1] caracterizaron cuándo dos aristas dadas de un multigrafo bipartito regular pueden recibir el mismo color usando tantos colores como indica el grado. Orientemos cada arista de izquierda a derecha. La obstrucción es un corte de tamaño igual al grado que contiene ambas aristas y cuyas aristas lo cruzan todas en el mismo sentido. Para dos radios, uno de cada estrella, se trata precisamente del puente mixto de la Sección 2 con la distribución prescrita de puertos. Para determinar un orden hay que realizar tres de estas correspondencias en una misma coloración. El hexágono explica por qué no basta comprobarlas por separado.
 
@@ -240,7 +240,7 @@ El último caso admite también una solución directa que solo requiere la ausen
 
 Con los índices de la Sección 4.4, el Lema 2.2 permite partir de una coloración de todo el polo en la que $\ell_k$ coincide con $r_i$. Esto resuelve las desigualdades en $i$ y $k$ porque los colores de cada lado son distintos. Si $\ell_j$ coincide con $r_j$, intercambiemos los colores de $\ell_i$ y $\ell_j$ en toda la pieza $U$. Por (1), cada uno de los cuatro colores aparece en una sola de sus salidas. Las posiciones del corte conservan así sus colores y el intercambio mantiene la coloración propia incluso en vértices con varias salidas. El nuevo color de $\ell_j$ difiere del de $r_j$ y ninguno de los colores intercambiados es el de $r_i$. El otro caso se obtiene invirtiendo los lados.
 
-Por lo tanto, todo corte ordinario no trivial de un contraejemplo mínimo tiene tamaño al menos tres. Al aplicar esto a un solo vértice vemos que no hay dos puertos originales con un extremo común.
+En un contraejemplo mínimo, de todo subconjunto propio no vacío de los vértices interiores salen al menos tres aristas ordinarias. Al tomar un solo vértice vemos que su grado ordinario es al menos tres. Como su grado total es cuatro, a lo sumo un puerto original incide en él.
 
 ## 5. Supresión de dos vértices adyacentes
 
@@ -345,7 +345,7 @@ Para comprobar el destino, cambiemos los dos colores de los extremos y leamos la
 
 ### 6.5. Una comprobación independiente de los cuatro perfiles
 
-Podemos reconstruir la Tabla 2 probando ambos órdenes cíclicos y las $4^3$ ternas ordenadas del corte para cada uno. Al ordenar cada terna y aplicar las simetrías de la Sección 6.4 quedan las siete filas objetivo. En cada una de las diez filas que requieren un intercambio, emparejamos el primer extremo disponible con cada pareja que permite (4) y repetimos el proceso con los extremos restantes. En cada uno de los 202 emparejamientos resultantes, al menos un intercambio de la tabla lleva a una fila anterior. El companion registra esta comprobación por separado del cálculo siguiente.
+Para verificar la Tabla 2 necesitamos una fila por órbita de objetivos. En las filas que no se extienden directamente, todo emparejamiento permitido debe ofrecer un intercambio que lleve a una fila anterior. Partimos de ambos órdenes cíclicos y de las $4^3$ ternas ordenadas del corte para cada uno. Al ordenar cada terna y aplicar las simetrías de la Sección 6.4 quedan las siete filas objetivo. En cada una de las diez filas que requieren un intercambio, emparejamos el primer extremo disponible con cada pareja que permite (4) y repetimos el proceso con los extremos restantes. En cada uno de los 202 emparejamientos resultantes, al menos un intercambio de la tabla lleva a una fila anterior. El [companion de formalización](https://github.com/jtraverso/two-precolored-stars/blob/main/05_formalization/companion-es.pdf), disponible en el repositorio del proyecto, registra esta comprobación por separado del cálculo siguiente.
 
 Para una comprobación independiente conservamos los cuatro perfiles y mantenemos fijos los índices originales. En cada perfil CERTO [16] construye su propia lista $T$ de objetivos antes de leer las exclusiones. Para cada uno de los dos órdenes cíclicos de (3) recorre las $4^{t-p}$ listas ordenadas de colores de las aristas virtuales. Copia cada lista en ambos cortes y, si $p=1$, añade el color trasladado al corte izquierdo. Normaliza cada palabra como en la Sección 6.1 y conserva un representante de cada órbita. En esta enumeración aparece todo multiconjunto de tamaño $t-p$. Un objetivo es extensible precisamente cuando su corte izquierdo contiene $t$ colores distintos.
 
@@ -419,11 +419,13 @@ Para las aristas rojas identifiquemos por parejas arbitrarias los cuatro vértic
 
 ## Preguntas abiertas
 
-Un puente mixto detecta exactamente cuándo se extienden cuatro órdenes. Con cinco órdenes aparece toda correspondencia prescrita, por lo que la obstrucción afecta a una permutación completa. ¿Qué rasgo del interior distingue cinco órdenes de seis? En particular, ¿se extienden los seis si todo corte de aristas no trivial del interior tiene tamaño al menos tres?
+Un puente mixto detecta exactamente cuándo se extienden cuatro órdenes. Con cinco órdenes aparece toda correspondencia prescrita, por lo que la obstrucción afecta a una permutación completa. ¿Qué rasgo del interior distingue cinco órdenes de seis? En particular, ¿se extienden los seis si de todo subconjunto propio no vacío de los vértices interiores salen al menos tres aristas ordinarias?
+
+Para $3,4,5$ vértices por lado, numerando primero los vértices con puerto, exactamente $1$, $159$ y $47\,091$ matrices de multiplicidades, respectivamente, satisfacen esta condición de corte. En el último caso, al permutar de manera independiente los dos vértices sin puerto de cada lado quedan $11\,895$ órbitas. La comprobación exhaustiva mediante emparejamientos de la Sección 6 del companion confirma que los seis órdenes se extienden en cada matriz.
 
 ## Verificación formal
 
-El companion presenta los ocho resultados numerados en el orden de sus declaraciones en `05_formalization/lean/Paper.lean`. La prueba del Lema 4.1 usa las dos plazas de la Sección 4.2. La inducción del Teorema 1.1 también admite la vía más breve de la Sección 4.5, de modo que puede prescindir de ese lema. Para el Teorema 7.1 la prueba formal sigue la construcción de la Sección 7.1.
+El archivo `Paper.lean` reúne los ocho resultados numerados. Se encuentra en la subcarpeta `lean` de `05_formalization` junto con las fuentes de las demostraciones. La prueba del Lema 4.1 usa las dos plazas de la Sección 4.2. La inducción del Teorema 1.1 también admite la vía más breve de la Sección 4.5, de modo que puede prescindir de ese lema. Para el Teorema 7.1 la prueba formal sigue la construcción de la Sección 7.1.
 
 CERTO [16] generó los cuatro certificados de la Tabla 3. Lean verifica las rondas de exclusión por reducción en el núcleo. El argumento sobre el grafo proporciona los caminos alternantes reales, ejecuta los intercambios y repone los vértices suprimidos. La formalización usa únicamente la extensionalidad proposicional, la elección clásica y la validez de los cocientes. El companion describe las comprobaciones independientes y el alcance de la compilación.
 
@@ -433,7 +435,7 @@ El autor agradece profundamente a su esposa María Paz y a sus hijos Lucas, Juan
 
 ## Uso de inteligencia artificial y herramientas computacionales
 
-El autor utilizó ChatGPT y Codex, de OpenAI, para explorar argumentos, editar el manuscrito y desarrollar código de verificación. CERTO generó los certificados finitos. Un programa independiente en JavaScript comprobó las exclusiones y enumeró los ejemplos. Python tradujo las rondas a datos de Lean. Las pruebas formales se desarrollaron con Lean 4 y Mathlib. El autor asume la responsabilidad de las matemáticas, el código, las referencias y la presentación. Ningún sistema de IA figura como autor.
+El autor utilizó ChatGPT y Codex, de OpenAI, para explorar argumentos, editar el manuscrito y desarrollar código de verificación. Una revisión con apoyo de IA sugirió la pregunta sobre los seis órdenes y señaló las referencias [17]–[19]. CERTO generó los certificados finitos. Un programa independiente en JavaScript comprobó las exclusiones y enumeró los ejemplos. Python tradujo las rondas a datos de Lean. Las pruebas formales se desarrollaron con Lean 4 y Mathlib. El autor asume la responsabilidad de las matemáticas, el código, las referencias y la presentación. Ningún sistema de IA figura como autor.
 
 ## Referencias
 
@@ -473,4 +475,4 @@ El autor utilizó ChatGPT y Codex, de OpenAI, para explorar argumentos, editar e
 
 [18] J. Fiala, [NP completeness of the edge precoloring extension problem on bipartite graphs](https://doi.org/10.1002/jgt.10088), *Journal of Graph Theory* 43 (2003), 156–160.
 
-[19] K. Edwards, A. Girão, J. van den Heuvel, R. J. Kang, G. J. Puleo, and J.-S. Sereni, [Extension from precoloured sets of edges](https://arxiv.org/abs/1407.4339v3), arXiv:1407.4339v3 (2018).
+[19] K. Edwards, A. Girão, J. van den Heuvel, R. J. Kang, G. J. Puleo, and J.-S. Sereni, [Extension from precoloured sets of edges](https://doi.org/10.37236/6303), *Electronic Journal of Combinatorics* 25(3) (2018), P3.1. DOI 10.37236/6303.

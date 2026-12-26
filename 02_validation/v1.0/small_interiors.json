@@ -1,0 +1,34 @@
+[
+  {
+    "side": 3,
+    "matrices": 1,
+    "orbits": 1,
+    "orbits_by_size": {
+      "1": 1
+    },
+    "orders_tested": 6,
+    "missing": 0
+  },
+  {
+    "side": 4,
+    "matrices": 159,
+    "orbits": 159,
+    "orbits_by_size": {
+      "1": 159
+    },
+    "orders_tested": 954,
+    "missing": 0
+  },
+  {
+    "side": 5,
+    "matrices": 47091,
+    "orbits": 11895,
+    "orbits_by_size": {
+      "1": 9,
+      "2": 231,
+      "4": 11655
+    },
+    "orders_tested": 282546,
+    "missing": 0
+  }
+]

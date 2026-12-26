@@ -8,6 +8,14 @@ python 03_reproducibility/verify.py
 
 The command compares the finite replay, labeled examples, path table, all joins, certificate data, Lean import closure, audit output and freeze hashes. It then compares the formulas, numbers, code identifiers, bibliography and numbered headings across languages, inspects every PDF hyperlink against the Markdown sources, checks figure sources and typography logs, reads both embedded archives and verifies the SHA-256 manifest. It does not invoke a proof search or contact a registry.
 
+## Small interiors in Further questions
+
+Run `python 03_reproducibility/small_interiors.py` from the repository root to reproduce [the data](../02_validation/v1.0/small_interiors.json). The main verification command runs this check too. Section 6 of the companion explains why the cut tests and matching sums suffice.
+
+The program fixes the labels of both triples of port vertices. It enumerates matrices by their margins and tests the minimum cut over all choices of a right shore for each left subset of size one or two. Complementation suffices through five vertices per side. Independently, sums of four matching matrices encode all possible identity-order colorings. Three bits per cell suffice because the maximum multiplicity is four. Permuting columns tests the six orders for each retained matrix. The hexagon from Table 1 has a cut of size two and supplies a negative control for the matching test.
+
+This computation supplies evidence about the question only. It introduces no dependency in the eight formal statements or their proofs.
+
 ## Rebuild the documents
 
 In a separate working copy install Pandoc 3.12.1 or compatible, Tectonic with the required LaTeX bundle, and PyMuPDF. Use the executable search path for Pandoc and Tectonic. Set OFFLINE=1 to require an already populated Tectonic cache.

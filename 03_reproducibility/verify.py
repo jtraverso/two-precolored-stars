@@ -31,6 +31,14 @@ with zipfile.ZipFile(z) as arc:
  assert not arc.testzip() and len(arc.namelist())==len(set(arc.namelist()))==meta['files']
  for key in arc.namelist():assert arc.read(key)==(f/key).read_bytes(),key
  assert len([k for k in arc.namelist() if k.startswith('lean/') and k.endswith('.lean')])==95
+sample=json.loads(subprocess.check_output([sys.executable,'03_reproducibility/small_interiors.py']))
+assert [(r['side'],r['matrices'],r['orbits'],r['orders_tested'],r['missing']) for r in sample]==[
+    (3,1,1,6,0),(4,159,159,954,0),(5,47091,11895,282546,0)]
+assert sample[-1]['orbits_by_size']=={'1':9,'2':231,'4':11655}
+assert sum(r['orders_tested'] for r in sample)==283506
+if refresh:write(a/'small_interiors.json',json.dumps(sample,indent=2)+'\n')
+else:assert load(a/'small_interiors.json')==sample
+print('PASS small interiors, 47,251 matrices and 283,506 order tests')
 results={}
 m=Path('01_manuscript')
 for dir,stem,count in [(m,'stars',2),(f,'companion',1),(Path('06_proof_ledger'),'ledger',0)]:
@@ -58,7 +66,13 @@ for dir,stem,count in [(m,'stars',2),(f,'companion',1),(Path('06_proof_ledger'),
     with pymupdf.open(pdf) as d:
         links=set(normalize(l['uri']) for pg in d for l in pg.get_links() if 'uri' in l)
         want={normalize(y) for y in re.findall(r'\]\(((?:https://|mailto:).*?)\)(?=,| ·|  |\n|$)',src)}
-        assert len(want)==(23 if stem=='stars' else 4) and want==links,(name,len(want),want-links,links-want)
+        assert len(want)==(24 if stem=='stars' else 4) and want==links,(name,len(want),want-links,links-want)
+        assert d.metadata['title']==src.splitlines()[0][2:]
+        assert d.metadata['author']=='Juan Pablo Traverso Gianini'
+        assert ('palettes' if lang=='en' else 'paletas') in d.metadata['keywords']
+        if stem=='stars':
+            assert 'https://github.com/jtraverso/two-precolored-stars/blob/main/05_formalization/companion-'+lang+'.pdf' in links
+            assert 'https://doi.org/10.37236/6303' in links
         assert all(len(pg.get_text().strip())>250 for pg in d),name
         assert all(27 < box[0] and box[2] < pg.rect.width-27 and box[1]>15 and box[3]<pg.rect.height-9 for pg in d for box in pg.get_text('blocks')),name
         assert len([p for p in d if len(p.get_drawings())>=14])>=count
@@ -66,11 +80,12 @@ for dir,stem,count in [(m,'stars',2),(f,'companion',1),(Path('06_proof_ledger'),
         assert all(v in text for v in ('Preprint 1.0','25645081','Juan Pablo Traverso Gianini'))
         assert not any(v in text for v in ('\ufffd','??','Private draft'))
         if stem=='stars':
+            assert 'Paper.lean' in text and '05_formalization' in text
             assert d.embfile_names()==[z.name] and d.embfile_get(z.name)==z.read_bytes()
             assert all('['+str(j)+']' in text for j in range(1,20))
         results[name]=dict(pages=len(d),figures=count,formula_segments=len(formula(src)),unique_links=sorted(links),sha256={p.as_posix():sha(p) for p in [md,tex,pdf,log]+[dir/g for g in figs]+[dir/(g[:-4]+'.tex') for g in figs]})
     print('PASS',name,results[name]['pages'],'pages',len(want),'links')
-report={'status':'PASS','version':'1.0','documents':results,'archive_sha256':sha(z),'records':{p.as_posix():sha(p) for p in [f/'audit/freeze.json',f/'audit/lean.log',f/'lean/Paper.lean',f/'audit/s6-certificate.json',f/'verify.py',*sorted(Path('03_reproducibility').glob('*.py')),Path('03_reproducibility/layout.tex')]}}
+report={'status':'PASS','version':'1.0','documents':results,'archive_sha256':sha(z),'records':{p.as_posix():sha(p) for p in [a/'small_interiors.json',f/'audit/freeze.json',f/'audit/lean.log',f/'lean/Paper.lean',f/'audit/s6-certificate.json',f/'verify.py',*sorted(Path('03_reproducibility').glob('*.py')),Path('03_reproducibility/layout.tex')]}}
 if refresh:write(a/'report.json',json.dumps(report,indent=2,ensure_ascii=False)+'\n')
 else:
  assert load(a/'report.json')==report

@@ -24,6 +24,7 @@ En un multigrafo bipartito 4-regular, ¿qué órdenes de los tres colores restan
 - [Eight Lean statements](05_formalization/lean/Paper.lean) and [source archive](05_formalization/TwoStars-Lean-v1.0.zip). Both paper PDFs embed this archive.
 - [Recorded clean build](05_formalization/audit/freeze.json), [axioms](05_formalization/audit/lean.log) and [dependency pins](05_formalization/FREEZE.json). The project and Galvin closure were rebuilt against cached Mathlib.
 - [Finite certificates](05_formalization/certo) and [short table](05_formalization/audit/single_path.json). The five-switch bound starts with a target on the enlarged boundary.
+- [Small interiors](02_validation/v1.0/small_interiors.json) and [reproduction script](03_reproducibility/small_interiors.py) for the question about six orders. The experiment covers up to five vertices per side and is separate from the eight proofs.
 - [Internal review](02_validation/v1.0/README.md), [literature](02_validation/v1.0/LITERATURE.md), [reproduction](03_reproducibility/README.md) and [SHA-256 manifest](04_integrity/SHA256SUMS).
 - [Separate Lean package for Palomar](https://github.com/jtraverso/two-precolored-stars-lean). That project uses Lake modules and separates the comparison problem from the solution. The archive here is the paper build.
 

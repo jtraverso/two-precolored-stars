@@ -42,6 +42,8 @@ for path in sorted(root.glob('0*/*-??.md')):
  body=body.replace(r'\subsection{Referencias}',r'\Needspace{12\baselineskip}\subsection{Referencias}\small\sloppy\setlength{\parskip}{0pt}')
  body=re.sub(r'\\texttt\{([^{}]*?/[^{}]+)\}',lambda m:r'\path{'+m[1].replace(r'\_','_')+'}',body)
  tex=(scripts/'layout.tex').read_text(encoding='utf8').replace('PAPERTITLE',title)+ '\n'+body+'\n'+r'\end{document}'+'\n'
+ keywords='Extensión de precoloraciones de aristas, multigrafos bipartitos, caminos alternantes, paletas' if es else 'Edge precoloring extension, bipartite multigraphs, alternating paths, palettes'
+ tex=tex.replace('pdfauthor={','pdfkeywords={'+keywords+'},pdfauthor={')
  if es:
      tex=tex.replace('Independent researcher, Santiago, Chile','Investigador independiente, Santiago, Chile').replace('December 26, 2026','26 de diciembre de 2026').replace('Project repository','Repositorio del proyecto').replace('en-US','es-CL').replace(r'\raggedbottom',r'\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabla}\raggedbottom')
  if stem.startswith('ledger-'):

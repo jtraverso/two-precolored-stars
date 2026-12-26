@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the preprint and specify the version used."
+message: "Please cite the preprint and specify the version used. CC BY 4.0 covers the text and figures. Apache-2.0 covers the code. See COPYRIGHT.md."
 type: software
 title: "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs"
 version: "1.0"
@@ -18,6 +18,7 @@ keywords:
 
 preferred-citation:
   type: article
+  license: CC-BY-4.0
   title: "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs"
   authors:
     - family-names: "Traverso Gianini"

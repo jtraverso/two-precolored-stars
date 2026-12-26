@@ -26,7 +26,7 @@
 \usepackage{graphicx,tikz}
 \providecommand{\pandocbounded}[1]{#1}
 \clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
-\hypersetup{pdftitle={Two Precolored Stars — Proof Companion},pdfauthor={Juan Pablo Traverso Gianini},pdflang={en-US},colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\hypersetup{pdftitle={Two Precolored Stars — Proof Companion},pdfkeywords={Edge precoloring extension, bipartite multigraphs, alternating paths, palettes},pdfauthor={Juan Pablo Traverso Gianini},pdflang={en-US},colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
 \title{Two Precolored Stars — Proof Companion}
 \author{Juan Pablo Traverso Gianini\\\small Independent researcher, Santiago, Chile\\\small \href{mailto:jtraverso@gmail.com}{jtraverso@gmail.com}\\\small \href{https://orcid.org/0009-0003-6068-4096}{ORCID 0009-0003-6068-4096}}
 \date{\small Preprint 1.0 \enspace$\cdot$\enspace December 26, 2026\\
@@ -38,7 +38,7 @@
 
 In \emph{Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs}, the colors around one star are given. Which orders of these colors can appear at its neighbor? A single perfect matching can settle one proposed correspondence. To settle three at once, we need to know how changing a matching affects the other colors. That distinction came up in work on the three-color spectrum of bicolored Steiner triple systems (CDR IV). The graph problem stands on its own. Its proof uses no hypothesis about triple systems.
 
-This companion follows the paper's numbering. Section 1 connects the eight results to Lean. Sections 2 and 3 compare proofs and test hypotheses. Sections 4 and 5 explain the finite calculation and the scope of its verification. All file paths are relative to \texttt{05\_formalization} in the accompanying repository.
+This companion follows the paper's numbering. Section 1 connects the eight results to Lean. Sections 2 and 3 compare proofs and test hypotheses. Sections 4 and 5 explain the finite calculation and its verification. Section 6 reports a separate experiment. Unless otherwise stated, paths are relative to \texttt{05\_formalization} in the accompanying repository.
 
 \subsection{1. Reading the formal statements}\label{reading-the-formal-statements}
 
@@ -185,8 +185,24 @@ On the four shortened traces we removed each of the 93 steps separately. Every d
 
 The files used by the paper are the four shortened traces. The script \path{lean/generate_traces.py} translates the round data into Lean. The proof kernel checks the finite steps together with the statements relating them to actual colorings. The mathematical argument does not require trusting the search that found those steps.
 
-The clean project build uses Lean 4.35.0-rc3, with a pinned Mathlib cache. It starts with an empty project output directory and compiles 95 project modules and 13 pinned dependency modules. The audit queries 362 declarations, including all eight statements in Section 1. Its only axioms are propositional extensionality, classical choice and quotient soundness. The package records the source and object digests, the ordered axiom output and the toolchain revisions. The five supplementary checks are recorded separately. The README gives commands for replay and distinguishes the project build from rebuilding Mathlib itself.
+The clean project build uses Lean 4.35.0-rc3, with a pinned Mathlib cache. It starts with an empty project output directory and compiles 95 project modules and 13 pinned dependency modules. The audit queries 362 declarations, including all eight statements in Section 1. Its only axioms are propositional extensionality, classical choice, and quotient soundness. The package records the source and object digests, the ordered axiom output and the toolchain revisions. The five supplementary checks are recorded separately. The README gives commands for replay and distinguishes the project build from rebuilding Mathlib itself.
 
-The author used ChatGPT and Codex to help develop proofs, verification programs and exposition. The accompanying records distinguish the written alternatives, the checked declarations and the computational tests. The author is responsible for the arguments and their presentation.
+\subsection{6. Testing all six orders on small interiors}\label{testing-all-six-orders-on-small-interiors}
+
+The experiment concerns the question at the end of the paper. None of the eight proofs uses it. The script \texttt{small\_interiors.py} is in \texttt{03\_reproducibility} at the repository root.
+
+Let \(n\in\{3,4,5\}\) be the size of each part. A singleton cut forces the three ports on each side to have distinct endpoints. Label those vertices first, in port order. Enumerate nonnegative integer matrices with row and column sums \(3,3,3\) followed by \(n-3\) fours. The entry in cell \((i,j)\) counts the parallel edges between those vertices.
+
+To test every cut, let \(X\) be the left vertices on one shore. At a right vertex \(j\) of degree \(d_j\), let \(b_j\) edges come from \(X\). Placing \(j\) on that shore costs \(d_j-b_j\) crossing edges and placing it on the opposite shore costs \(b_j\). Right vertices are independent, so the smallest cut for a given nonempty proper \(X\) has size
+
+\[\sum_j\min(b_j,d_j-b_j).\]
+
+Taking complements reduces the test to one or two rows. If \(X\) is empty or full, a nonempty proper shore cuts at least one entire vertex degree. We keep exactly the matrices for which every cut tested has size at least three.
+
+For each order, permute the first three columns so that corresponding ports have equal indices. Each port color matches all vertices except its two port endpoints. The fourth color matches all vertices. Thus the matrix must be a sum of three matching matrices, each omitting its own pair, and one permutation matrix. Conversely, assign the contributions in each cell to distinct parallel edges. Each summand then supplies its color class, so this test is sufficient as well.
+
+We obtain \(1\), \(159\), and \(47\,091\) matrices. For \(n=5\), independent swaps of the last two rows and columns give \(9\) orbits of size one, \(231\) of size two, and \(11\,655\) of size four. These account for all \(11\,895\) orbits. The program tests all six orders on each labeled matrix regardless of its orbit. All \(283\,506\) tests succeed.
+
+\textbf{Use of computational tools.} The author used ChatGPT and Codex to help develop proofs, verification programs, and exposition. The accompanying records distinguish the written alternatives, the checked declarations and the computational tests. The author is responsible for the arguments and their presentation.
 
 \end{document}

@@ -10,7 +10,7 @@ Preprint 1.0 · 26 de diciembre de 2026
 
 En *Extensión de dos estrellas precoloreadas en multigrafos bipartitos 4-regulares* se conocen los colores de las aristas de una estrella. ¿En qué órdenes pueden aparecer en la estrella vecina? Un solo emparejamiento perfecto puede resolver una correspondencia propuesta. Para resolver tres a la vez necesitamos saber cómo afecta a los demás colores un cambio de emparejamiento. Esta distinción surgió al trabajar en el espectro de tres colores de los sistemas de ternas de Steiner bicoloreados (CDR IV). El problema de grafos es autónomo y su demostración prescinde de hipótesis sobre sistemas de ternas.
 
-Este companion sigue la numeración del paper. La Sección 1 vincula los ocho resultados con Lean. Las Secciones 2 y 3 comparan las pruebas y ponen a prueba las hipótesis. Las Secciones 4 y 5 explican el cálculo finito y el alcance de la verificación. Todas las rutas son relativas a `05_formalization` en el repositorio adjunto.
+Este companion sigue la numeración del paper. La Sección 1 vincula los ocho resultados con Lean. Las Secciones 2 y 3 comparan las pruebas y ponen a prueba las hipótesis. Las Secciones 4 y 5 explican el cálculo finito y su verificación. La Sección 6 describe un experimento independiente. Salvo indicación en contrario, las rutas son relativas a `05_formalization` en el repositorio adjunto.
 
 ## 1. Lectura de los enunciados formales
 
@@ -152,4 +152,20 @@ Los archivos que utiliza el paper son las cuatro trazas abreviadas. El programa 
 
 La compilación limpia del proyecto usa Lean 4.35.0-rc3 con una caché de Mathlib fijada a una revisión concreta. Parte de un directorio de salida vacío y compila 95 módulos del proyecto y 13 de la dependencia fijada. La auditoría consulta 362 declaraciones, incluidos los ocho enunciados de la Sección 1. Sus únicos axiomas son la extensionalidad proposicional, la elección clásica y la validez de los cocientes. El paquete registra los hashes de las fuentes y los objetos, la salida ordenada de los axiomas y las revisiones de las herramientas. Las cinco comprobaciones suplementarias se registran por separado. El README indica los comandos para repetir las pruebas y distingue la compilación del proyecto de una reconstrucción de Mathlib.
 
-El autor utilizó ChatGPT y Codex como apoyo para desarrollar demostraciones, programas de verificación y la exposición. Los documentos adjuntos distinguen las alternativas escritas, las declaraciones verificadas y las pruebas computacionales. El autor es responsable de los argumentos y su presentación.
+## 6. Los seis órdenes en interiores pequeños
+
+Este experimento aborda la pregunta final del artículo. Las ocho demostraciones son independientes del cálculo. El programa `small_interiors.py` está en la carpeta `03_reproducibility` de la raíz del repositorio.
+
+Sea $n\in\{3,4,5\}$ el tamaño de cada parte. El corte de un solo vértice obliga a que los tres puertos de cada lado tengan extremos distintos. Numeremos primero esos vértices en el orden de los puertos. Enumeramos las matrices de enteros no negativos cuyas sumas de filas y de columnas son $3,3,3$ seguidos de $n-3$ cuatros. La entrada de la celda $(i,j)$ cuenta las aristas paralelas entre esos vértices.
+
+Para comprobar todos los cortes, sea $X$ el conjunto de vértices izquierdos de una orilla. Sea $j$ un vértice derecho de grado $d_j$ y sea $b_j$ el número de aristas que lo unen con $X$. Si situamos $j$ en esa orilla, cruzan $d_j-b_j$ aristas, y si lo situamos en la opuesta cruzan $b_j$. Como podemos elegir la posición de cada vértice derecho por separado, para cada $X$ propio no vacío el corte mínimo tiene tamaño
+$$
+\sum_j\min(b_j,d_j-b_j).
+$$
+Al tomar complementos basta examinar una o dos filas. Si $X$ es vacío o contiene todo el lado izquierdo, en un corte con ambas orillas no vacías cruzan todas las aristas de al menos un vértice. Conservamos las matrices para las que cada corte examinado tiene tamaño al menos tres.
+
+Para cada orden permutamos las tres primeras columnas de modo que los puertos correspondientes tengan el mismo índice. Cada color de puerto empareja todos los vértices salvo sus dos extremos. El cuarto color empareja todos los vértices. La matriz debe ser, por tanto, suma de tres matrices de emparejamiento que omiten cada una su propio par y de una matriz de permutación. Recíprocamente, en cada celda asignamos las contribuciones de los sumandos a aristas paralelas distintas. Cada sumando determina así su clase de color, lo que prueba la suficiencia.
+
+Obtenemos $1$, $159$ y $47\,091$ matrices. Para $n=5$, los intercambios independientes de las dos últimas filas y las dos últimas columnas dan $9$ órbitas de tamaño uno, $231$ de tamaño dos y $11\,655$ de tamaño cuatro. En total son $11\,895$ órbitas. El programa prueba los seis órdenes en cada matriz etiquetada con independencia de su órbita. Las $283\,506$ pruebas dan resultado positivo.
+
+**Uso de herramientas computacionales.** El autor utilizó ChatGPT y Codex como apoyo para desarrollar demostraciones, programas de verificación y la exposición. Los documentos adjuntos distinguen las alternativas escritas, las declaraciones verificadas y las pruebas computacionales. El autor es responsable de los argumentos y su presentación.
