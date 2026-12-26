@@ -28,3 +28,11 @@ The source and object comparisons tie this edition to the recorded clean project
 The written reduction by adding two-port components and the Euler-tour proof are alternatives to the formal routes. The complete Lean induction checks four profiles directly and the palette proof in Lean uses incidence assignments. Neither an upper bound on the total number of recolored edges nor a characterization of five versus six orders is claimed.
 
 The companion public Lean repository isolates the proof comparison for Palomar. Its challenge has eight intentional placeholders. The paper archive contains no challenge. No status of the external intake or of peer review is inferred from the internal verdict.
+
+## Independent Palomar preflight
+
+The [full workflow](https://github.com/jtraverso/two-precolored-stars-lean/actions/runs/51975822540) passed for [the public proof commit](https://github.com/jtraverso/two-precolored-stars-lean/tree/528536f4338d88be5468394401bcb981fd2f3142). The [original mechanical report](palomar-preflight.json) covers all eight named statements. It lists no definition holes. The Lean default kernel accepted the solution and both external checkers, con-ron and nanoda, returned success. Its error and warning arrays are empty.
+
+The packaging uses public modules, a pinned Lake import of Galvin–Dinitz, and independent challenge and solution files. The project source archive embedded in the paper remains bound to its own clean build. The comparison copy uses explicit proofs of the residue bounds, matches the implicit argument order of Joined, and applies the pair-index identity only to goals remaining after simplification. The first preflight exposed the redundant tactic. Its [diagnostic run](https://github.com/jtraverso/two-precolored-stars-lean/actions/runs/51974849223) is retained for provenance.
+
+This is a preflight report. The workflow identifier preflight001 is local to the check and is not a Palomar accession number.
