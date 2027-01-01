@@ -1,7 +1,7 @@
 # Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs
 
 **Juan Pablo Traverso Gianini** · Independent researcher, Santiago, Chile · [ORCID](https://orcid.org/0009-0003-6068-4096)  
-Preprint 1.0 · December 26, 2026 · [DOI 10.5281/zenodo.25645081](https://doi.org/10.5281/zenodo.25645081) · [Read on alphaXiv](https://www.alphaxiv.org/abs/2612.precolored-stars-bipartite-multigraphs)
+Preprint 1.0 · December 26, 2026 · [DOI 10.5281/zenodo.25645081](https://doi.org/10.5281/zenodo.25645081) · [Read on alphaXiv](https://www.alphaxiv.org/abs/2612.precolored-stars-bipartite-multigraphs) · [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000172&version=1)
 
 A single edge joins the centers of two stars. Once we prescribe the four colors at one center, which of the six orders at its neighbor extend to a proper edge coloring of the graph?
 
